@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cancel">Cancelar</string>
+
+    <string name="welcome_body">Juega a los juegos de tu consola en una pantalla gigante dentro del visor, con la tele apagada. Inicia sesión una vez con tu cuenta y la app encuentra la consola sola.</string>
+    <string name="welcome_sign_in">Iniciar sesión con tu cuenta de PlayStation</string>
+    <string name="sign_in_failed">No se pudo iniciar sesión. Comprueba que el visor tenga internet e inténtalo de nuevo.</string>
+    <string name="sign_out">Cerrar sesión</string>
+    <string name="login_title">Inicia sesión con tu cuenta de PlayStation</string>
+
+    <string name="consoles_title">Tus consolas</string>
+    <string name="consoles_searching">Buscando la consola en tu Wi-Fi…</string>
+    <string name="consoles_searching_hint">La consola debe estar encendida, o en modo de reposo (luz naranja), y conectada al mismo Wi-Fi que el visor. ¿Es la primera vez? Toca \"Cómo preparar la consola\".</string>
+    <string name="console_ready">Encendida</string>
+    <string name="console_standby">En modo de reposo (luz naranja)</string>
+    <string name="console_offline">No se encuentra en este Wi-Fi</string>
+    <string name="console_waking">Encendiendo…</string>
+    <string name="console_pair">Emparejar</string>
+    <string name="console_play">Jugar</string>
+    <string name="console_wake_and_play">Encender y jugar</string>
+    <string name="console_forget">Quitar</string>
+    <string name="console_rename">Renombrar</string>
+    <string name="rename_title">Renombrar esta consola</string>
+    <string name="rename_hint">Nombre visible solo en esta app; la consola conserva el suyo.</string>
+    <string name="rename_save">Guardar</string>
+    <string name="wake_timeout">La consola no se encendió sola. Enciéndela con su botón e inténtalo de nuevo.</string>
+
+    <string name="pair_title">Emparejar con %1$s</string>
+    <string name="pair_steps">Esto solo se pide una vez. En la tele, con el mando de la consola, abre Ajustes › Sistema › Uso a distancia › Emparejar dispositivo. Aparecerá un código de 8 dígitos: escríbelo aquí.</string>
+    <string name="pair_code_label">Código de 8 dígitos</string>
+    <string name="pair_failed">No funcionó. Revisa los dígitos y comprueba que la consola use la misma cuenta de PlayStation con la que iniciaste sesión aquí. El código cambia en cada intento.</string>
+
+    <string name="stream_connecting">Conectando…</string>
+    <string name="stream_exit_hint">Para salir: mantén pulsados L1 + R1 + Options</string>
+    <string name="stream_failed_start">No se pudo conectar con la consola.</string>
+    <string name="stream_ended_error">Se perdió la conexión: %1$s</string>
+    <string name="stream_login_pin_title">Escribe el código de 4 dígitos de tu perfil en la consola</string>
+    <string name="stream_login_pin_incorrect">Código incorrecto. Inténtalo de nuevo</string>
+    <string name="immersive_failed">No se pudo iniciar la pantalla inmersiva.</string>
+    <string name="welcome_browser_sign_in">¿No carga la página de inicio de sesión? Usa el navegador</string>
+    <string name="browser_login_title">Iniciar sesión con el navegador</string>
+    <string name="browser_login_step_1">1. Abre la página de inicio de sesión en el navegador e inicia sesión. Al terminar, llegarás a una página en blanco.</string>
+    <string name="browser_login_open">Abrir el navegador</string>
+    <string name="browser_login_step_2">2. Copia la dirección de esa página en blanco desde la barra de direcciones y pégala aquí.</string>
+    <string name="browser_login_address_label">Dirección de la página en blanco</string>
+    <string name="browser_login_rejected">Esa no es la dirección de la página final. Empieza por https://remoteplay.dl.playstation.net</string>
+    <string name="browser_login_continue">Continuar</string>
+    <string name="immersive_hint">Toque en PS: ajustar la pantalla  ·  Mantener PS: menú de la consola  ·  Salir: mantén L1 + R1 + Options</string>
+    <string name="bar_save_preset">+ Guardar pantalla</string>
+    <string name="bar_remove_preset">Quitar %1$s</string>
+    <string name="bar_preset_base">Pantalla</string>
+    <string name="preset_sofa">Sofá</string>
+    <string name="preset_cinema">Cine</string>
+    <string name="preset_desk">Escritorio</string>
+    <string name="bar_size">Tamaño</string>
+    <string name="bar_distance">Distancia</string>
+    <string name="bar_shape">FORMA</string>
+    <string name="bar_shape_flat">Plana</string>
+    <string name="bar_shape_curved">Curva</string>
+    <string name="bar_background">FONDO</string>
+    <string name="bar_background_room">Sala</string>
+    <string name="bar_background_dark">Oscuro</string>
+    <string name="bar_leave">Desconectar</string>
+    <string name="bar_close">Cerrar</string>
+    <string name="bar_position">POSICIÓN</string>
+    <string name="bar_position_fixed">Fija</string>
+    <string name="bar_position_follow">Me sigue</string>
+    <string name="bar_reset_presets">Restaurar</string>
+    <string name="bar_reset_confirm">¿Seguro?</string>
+    <string name="rest_button">Reposo</string>
+    <string name="bar_backspace">Borrar</string>
+    <string name="streaming_notice">La imagen se transmite desde tu propia consola. Necesita un Wi-Fi rápido y estable; lo mejor es estar cerca del router.</string>
+    <string name="controller_title">Opciones</string>
+    <string name="controller_intro">Las cuatro primeras son para un DualSense (el mando de la PS5) conectado al visor por Bluetooth. Se aplican la próxima vez que te conectes a la consola.</string>
+    <string name="controller_triggers">Gatillos adaptativos</string>
+    <string name="controller_triggers_detail">Los gatillos L2 y R2 se endurecen o vibran según lo pida el juego, como en la consola.</string>
+    <string name="controller_lights">Luces del mando</string>
+    <string name="controller_lights_detail">La luz del mando cambia de color igual que en la consola.</string>
+    <string name="controller_motion">Movimiento y panel táctil</string>
+    <string name="controller_motion_detail">Para juegos que piden inclinar el mando o deslizar el dedo por su panel táctil.</string>
+    <string name="controller_haptics">Vibración detallada (en pruebas)</string>
+    <string name="controller_haptics_detail">La vibración más rica de los juegos de PS5. Aún la estamos ajustando: puede ir con retraso o sentirse áspera.</string>
+    <string name="controller_done">Listo</string>
+    <string name="option_smooth">Generación de fotogramas (experimental)</string>
+    <string name="option_smooth_detail">Experimental. Crea fotogramas intermedios para los juegos que van a 30 fotogramas por segundo y los hace más fluidos. Los juegos que ya van a 60 se quedan como están. Puede mostrar fallos: los bordes pueden temblar en movimientos rápidos.</string>
+    <string name="option_ambient">Luz ambiental</string>
+    <string name="option_ambient_detail">Un marco fino alrededor de la pantalla y los colores de la imagen brillando suavemente a su alrededor.</string>
+    <string-array name="pad_controls">
+        <item>Cruz</item>
+        <item>Círculo</item>
+        <item>Cuadrado</item>
+        <item>Triángulo</item>
+        <item>Cruceta izquierda</item>
+        <item>Cruceta derecha</item>
+        <item>Cruceta arriba</item>
+        <item>Cruceta abajo</item>
+        <item>L1</item>
+        <item>R1</item>
+        <item>L3 (pulsar el stick izquierdo)</item>
+        <item>R3 (pulsar el stick derecho)</item>
+        <item>Options</item>
+        <item>Create</item>
+        <item>Clic del panel táctil</item>
+        <item>PS</item>
+        <item>L2</item>
+        <item>R2</item>
+        <item>Stick izquierdo: empujar a la derecha</item>
+        <item>Stick izquierdo: empujar hacia abajo</item>
+        <item>Stick derecho: empujar a la derecha</item>
+        <item>Stick derecho: empujar hacia abajo</item>
+    </string-array>
+    <string name="pad_learn_open">Configurar otro mando</string>
+    <string name="pad_learn_title">Botones del mando</string>
+    <string name="pad_learn_waiting">Para un mando que no sea de PlayStation, o cuyos botones salgan cambiados. Pulsa cualquier botón para empezar.</string>
+    <string name="pad_learn_prompt">En tu mando, pulsa:</string>
+    <string name="pad_learn_step">%1$d de %2$d</string>
+    <string name="pad_learn_skip">Saltar este</string>
+    <string name="pad_learn_reset">Volver al estándar</string>
+    <string name="pad_learn_done">Todo listo. La app recordará este mando.</string>
+    <string name="bar_options">Ajustes de vídeo</string>
+    <string name="bar_console_mark">MANDO</string>
+    <string name="bar_options_back">Atrás</string>
+    <string name="bar_options_hint">Elige qué quieres cambiar. La generación de fotogramas abre su propia lista.</string>
+    <string name="bar_option_triggers">Gatillos adaptativos</string>
+    <string name="bar_option_lights">Luces del mando</string>
+    <string name="bar_option_motion">Movimiento y panel táctil</string>
+    <string name="bar_option_haptics">Vibración detallada</string>
+    <string name="bar_option_smooth">Generación de fotogramas</string>
+    <string name="bar_option_on">Sí</string>
+    <string name="stream_connecting_remote">Conectando por internet… puede tardar hasta un minuto</string>
+    <string name="consoles_local">En esta red (mejor imagen, menos retraso)</string>
+    <string name="consoles_remote">Por internet (más retraso)</string>
+    <string name="consoles_remote_hint">Para jugar fuera de casa. La imagen es menos nítida y los controles responden un poco más tarde que en casa. La consola debe estar encendida, o en modo de reposo con \"Mantenerse conectado a Internet\" activado.</string>
+    <string name="consoles_remote_loading">Buscando las consolas de tu cuenta…</string>
+    <string name="consoles_remote_empty">Ninguna consola de tu cuenta tiene activado el Uso a distancia. Toca \"Cómo preparar la consola\".</string>
+    <string name="consoles_remote_error">No se pudo consultar tu cuenta en este momento (%1$s). Comprueba que el visor tenga internet.</string>
+    <string name="consoles_remote_retry">Reintentar</string>
+    <string name="consoles_remote_off">El Uso a distancia está desactivado en esta consola</string>
+    <string name="console_play_remote">Jugar por internet</string>
+    <string name="consoles_local_empty">Aún no se encontró ninguna consola en esta red.</string>
+    <string name="guide_open">Cómo preparar la consola</string>
+    <string name="guide_title">Antes de empezar, en la consola</string>
+    <string name="guide_intro">Esto se hace una sola vez, con la consola conectada a una tele. Después ya no necesitas la tele.</string>
+    <string name="guide_done">Entendido</string>
+    <string-array name="guide_steps">
+        <item>Inicia sesión en la consola con la misma cuenta de PlayStation Network que usaste aquí.</item>
+        <item>Abre Ajustes › Sistema › Uso a distancia y activa \"Activar el Uso a distancia\". (En algunos países \"Ajustes\" se llama \"Configuración\".)</item>
+        <item>Para iniciarlo desde el modo de reposo: Ajustes › Sistema › Ahorro de energía › Funciones disponibles en modo de reposo, y activa \"Mantenerse conectado a Internet\" y \"Activar el encendido de tu PS5 desde la red\".</item>
+        <item>En esta red: cuando la consola aparezca aquí, toca Emparejar. En la consola abre Ajustes › Sistema › Uso a distancia › Emparejar dispositivo y escribe el código de 8 dígitos que muestra.</item>
+        <item>Fuera de casa no hace falta código: la consola aparece sola en \"Por internet\".</item>
+    </string-array>
+    <string name="consoles_local_hint">Úsalo en casa, con el visor en el mismo Wi-Fi que la consola.</string>
+    <string name="quit_restart">La consola no completó la conexión. Reiníciala (apágala del todo y vuelve a encenderla) e inténtalo una vez más.</string>
+    <string name="quit_in_use">La consola indica que el Uso a distancia ya lo está usando otro dispositivo. Cierra la otra conexión e inténtalo de nuevo. Si no hay ninguna, reinicia la consola.</string>
+    <string name="quit_refused">La consola rechazó la conexión. Comprueba que el Uso a distancia esté activado en la consola y que siga emparejada con este visor.</string>
+    <string name="quit_version">La consola pide una versión más reciente de esta app. Actualiza Farsofa.</string>
+    <string name="quit_disconnected">La consola cerró la conexión. Esto pasa cuando alguien empieza a usar la consola con la misma cuenta.</string>
+    <string name="quit_remote_link">No se pudo establecer el enlace por internet. Comprueba que la consola use la misma cuenta de PlayStation con la que iniciaste sesión aquí.</string>
+    <string name="quit_other">Se perdió la conexión. Si sigue pasando, reinicia la consola e inténtalo de nuevo.</string>
+    <string name="quit_remote_failed">No se pudo conectar por internet (%1$s). Consulta \"Cómo preparar la consola\"; si todo ya está activado, reinicia la consola e inténtalo de nuevo.</string>
+    <string name="report_open">¿Algo salió mal? Envía un informe de error</string>
+    <string name="report_title">Enviar un informe de error</string>
+    <string name="report_body">La app guarda en el visor un registro técnico de las últimas veces que jugaste: qué funcionó, dónde se cortó la conexión, qué tan bueno era el Wi-Fi. Enviarlo ayuda a encontrar y corregir el problema.</string>
+    <string name="report_privacy">No se incluye: tu cuenta, tu contraseña, el nombre de la consola ni las direcciones de tu red. No se envía nada hasta que toques Enviar.</string>
+    <string name="report_send">Enviar</string>
+    <string name="report_failed">No se pudo enviar en este momento. Comprueba que el visor tenga internet e inténtalo de nuevo.</string>
+    <string name="report_sent">Informe enviado. Este es su código:</string>
+    <string name="report_sent_hint">Si pides ayuda en contato@allbele.com, indica este código para que podamos encontrar tu informe.</string>
+    <string name="bar_option_count">Contador de fotogramas</string>
+    <string name="frame_count">%1$d del juego + %2$d creados por la app (%3$d por segundo en total) · mayor espera %4$d ms</string>
+    <string name="frame_count_off">La generación de fotogramas está desactivada: el juego muestra solo sus propias imágenes</string>
+    <string name="welcome_sample">¿No tienes una consola cerca? Mira la pantalla con una imagen de muestra</string>
+    <string name="sample_hint">Imagen de muestra  ·  Menu (mando izquierdo) o botón PS: ajustar la pantalla o volver</string>
+    <string name="sample_caption">Imagen de muestra · aquí se verá tu juego</string>
+    <string name="quit_never_connected">No se pudo entrar en la consola esta vez. Inténtalo de nuevo. Si sigue pasando, reinicia la consola (apágala del todo y vuelve a encenderla): normalmente lo soluciona.</string>
+    <string name="quit_console_ended">La consola cerró la conexión. Puede que se haya apagado o pasado a modo de reposo.</string>
+    <string name="bar_row_screen">Pantalla</string>
+    <string name="bar_row_adjust">Ajuste</string>
+    <string name="bar_row_console">Consola</string>
+    <string name="bar_options_ps_hint">Mantener PS abre directamente el menú de la consola, sin pasar por este panel.</string>
+    <string name="hint_adjust">Ajustar la pantalla</string>
+    <string name="hint_console_menu">Menú de la consola</string>
+    <string name="hint_leave">Salir</string>
+    <string name="hint_held">mantener</string>
+    <string name="welcome_headline">Tu PS5 en una pantalla gigante, desde el sofá.</string>
+    <string name="welcome_lead">Inicia sesión una vez con tu cuenta de PlayStation y la consola aparece sola.</string>
+    <string name="welcome_sample_short">Ver la pantalla sin consola</string>
+    <string name="browser_login_card1_title">Abre la página e inicia sesión en tu cuenta</string>
+    <string name="browser_login_card1_body">Al terminar llegas a una página en blanco. Es lo normal.</string>
+    <string name="browser_login_card2_title">Copia la dirección de esa página en blanco</string>
+    <string name="browser_login_card2_body">Toca la barra de direcciones, copia todo y pégalo aquí.</string>
+    <string name="browser_login_paste">Pega la dirección aquí</string>
+    <string name="login_notice">Estás en la página de Sony. Farsofa no ve tu contraseña.</string>
+    <string name="nav_controller">Mando</string>
+    <string name="nav_help">Ayuda</string>
+    <string name="nav_account">Cuenta</string>
+    <string name="help_title">Ayuda</string>
+    <string name="help_contact">¿Dudas? Escribe a contato@allbele.com</string>
+    <string name="help_connection">Ayuda con la conexión</string>
+    <string name="help_bt_title">Por qué la app pide acceso a dispositivos cercanos</string>
+    <string name="help_bt_body">Así la app puede hablar con tu DualSense por Bluetooth: gatillos adaptativos, luces y vibración detallada.\nSin esto el mando funciona igual, solo que sin esos extras. A continuación, el visor te pedirá permiso.</string>
+    <string name="help_bt_continue">Continuar</string>
+    <string name="help_bt_later">Ahora no</string>
+    <string name="mic_title">Micrófono</string>
+    <string name="mic_detail">Para el chat de voz en juegos y grupos: tu voz va a tu consola. Cada partida empieza en silencio. Para hablar, abre la barra durante el juego y, en la fila Consola, pasa de Mudo a Hablar. Con altavoces, quienes hablan contigo pueden oír eco: usa auriculares.</string>
+    <string name="mic_rationale_title">Por qué la app pide el micrófono</string>
+    <string name="mic_rationale_body">Así tu voz llega a la consola, para el chat de voz en juegos y grupos. Va solo a tu propia consola y solo mientras el micrófono está activado.\nA continuación, el visor te pedirá permiso.</string>
+    <string name="mic_rationale_continue">Continuar</string>
+    <string name="mic_rationale_later">Ahora no</string>
+    <string name="mic_bar_muted">Mudo</string>
+    <string name="mic_bar_open">Hablar</string>
+    <string name="help_need_title">Lo que necesitas</string>
+    <string name="help_need_1">Una PS5, y una tele solo para la primera preparación</string>
+    <string name="help_need_2">La cuenta de PlayStation que usas en la consola</string>
+    <string name="help_need_3">Un mando emparejado con el visor, o los mandos Touch</string>
+    <string name="help_back">Atrás</string>
+    <string name="account_title">Cuenta</string>
+    <string name="account_body">Has iniciado sesión con tu cuenta de PlayStation.</string>
+    <string name="consoles_searching_title">Buscando consolas en esta red</string>
+    <string name="consoles_searching_body">Enciende la PS5 o déjala en reposo, en el mismo Wi-Fi que el visor. Aparecerá aquí sola.</string>
+    <string name="consoles_searching_short">Buscando…</string>
+    <string name="console_status_unlinked">%1$s. Aún sin emparejar</string>
+    <string name="console_remote_status">Fuera de esta red. Debe estar encendida o en reposo</string>
+    <string name="notice_title">La conexión no funcionó</string>
+    <string name="notice_other">Otras causas</string>
+    <string name="pair_intro">En la consola, abre esta ruta y escribe aquí el código de 8 dígitos que aparezca.</string>
+    <string name="path_settings">Ajustes</string>
+    <string name="path_system">Sistema</string>
+    <string name="path_remote_play">Uso a distancia</string>
+    <string name="path_link_device">Emparejar dispositivo</string>
+    <string name="path_power_saving">Ahorro de energía</string>
+    <string name="path_rest_features">Funciones disponibles en modo de reposo</string>
+    <string name="path_enable_remote">Activar el Uso a distancia</string>
+    <string name="controller_subtitle">Valen para el DualSense emparejado con el visor, desde la próxima partida.</string>
+    <string name="controller_haptics_title">Vibración detallada</string>
+    <string name="chip_testing">en pruebas</string>
+    <string name="controller_deadzone">Zona muerta de los sticks</string>
+    <string name="controller_deadzone_detail">Auméntala si el personaje se mueve solo.</string>
+    <string name="guide_card1_title">La misma cuenta</string>
+    <string name="guide_card2_title">Activa el Uso a distancia</string>
+    <string name="guide_card3_title">Deja que el reposo encienda la consola</string>
+    <string name="guide_card3_body">Activa las dos opciones para que la consola se encienda sola.</string>
+    <string name="guide_card4_title">Empareja en esta red</string>
+    <string name="guide_card4_body">Cuando la consola aparezca aquí, elige Emparejar y escribe el código de 8 dígitos.</string>
+    <string name="guide_note_title">Fuera de casa no hay código.</string>
+    <string name="guide_note_body">La consola aparece sola como \"Jugar por internet\".</string>
+    <string name="report_headline">¿Algo salió mal?</string>
+    <string name="report_included_title">Va en el informe</string>
+    <string name="report_included">Modelo del visor, versión de la app, tiempos y errores de conexión.</string>
+    <string name="report_excluded_title">No va</string>
+    <string name="report_excluded">Tu cuenta, contraseña, imágenes del juego ni direcciones de red.</string>
+    <string name="settings_picture">Imagen</string>
+    <string name="settings_controller">Mando</string>
+    <string name="option_bitrate">Tasa de bits</string>
+    <string name="option_bitrate_detail">Cuánto envía la consola. Bájala si la imagen se entrecorta; súbela con un Wi-Fi fuerte.</string>
+    <string name="option_bitrate_auto">Automática</string>
+    <string name="option_bitrate_value">%1$d Mbps</string>
+    <string name="option_sharpen">Nitidez</string>
+    <string name="option_sharpen_detail">Resalta los detalles finos de la imagen.</string>
+    <string name="option_sharpen_off">Desactivada</string>
+    <string name="option_sharpen_low">Suave</string>
+    <string name="option_sharpen_mid">Media</string>
+    <string name="option_sharpen_high">Fuerte</string>
+    <string name="option_hdr">HDR</string>
+    <string name="option_hdr_detail">Pide a la consola su imagen en HDR (10 bits) y la ajusta a la pantalla del visor. El HDR debe estar activado en la consola.</string>
+    <string name="nav_video">Vídeo</string>
+    <string name="video_subtitle">Se aplican a partir del próximo juego que inicies.</string>
+    <string name="stream_reconnecting">Reconectando…</string>
+    <string name="stream_hdr_on">Activando el HDR…</string>
+    <string name="stream_hdr_off">Desactivando el HDR…</string>
+
+    <!-- Connecting a controller to the headset -->
+    <string name="padguide_title">Conecta el mando al visor</string>
+    <string name="padguide_badge">Mando conectado: %1$s</string>
+    <string name="padguide_step1_title">Pon el mando en modo de emparejamiento</string>
+    <string name="padguide_step1_body">Con el mando apagado, mantén pulsados a la vez el botón Create (el pequeño, a la izquierda del panel táctil) y el botón PS hasta que la barra de luz empiece a parpadear.</string>
+    <string name="padguide_step2_title">Empárejalo en el Bluetooth del visor</string>
+    <string name="padguide_step2_body">Abre los ajustes de Bluetooth del visor con el botón de abajo. Elige emparejar un dispositivo nuevo y toca \"DualSense Wireless Controller\".</string>
+    <string name="padguide_open_bluetooth">Abrir ajustes de Bluetooth</string>
+    <string name="padguide_step3_title">Juega</string>
+    <string name="padguide_step3_body">La luz se queda encendida. A partir de ahora, para encender el mando, pulsa el botón PS con el visor puesto. Con la consola en otra habitación, o fuera de casa, funciona igual: el mando habla con el visor.</string>
+    <string name="padguide_note_title">No se conecta a la consola.</string>
+    <string name="padguide_note_body">Un mando habla con un solo aparato a la vez. Mientras esté emparejado con el visor, no enciende la consola. Para volver a usarlo en la consola, conéctalo a ella con el cable USB y pulsa el botón PS.</string>
+    <string name="padguide_other">Otros mandos Bluetooth también sirven. Los mandos Touch funcionan sin emparejar nada.</string>
+    <string name="padguide_menu">Conectar el mando</string>
+    <string name="padguide_next">Siguiente: conectar el mando</string>
+    <string name="padguide_warn_title">Ningún mando conectado al visor</string>
+    <string name="padguide_warn_body">Empareja el mando con el visor, no con la consola.\nO juega con los mandos Touch.</string>
+    <string name="padguide_warn_how">Cómo conectarlo</string>
+    <string name="padguide_warn_touch">Jugar con los mandos Touch</string>
+</resources>

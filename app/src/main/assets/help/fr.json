@@ -1,0 +1,176 @@
+{
+  "version": 2,
+  "min_app": 0,
+  "notice": null,
+  "topics": [
+    {
+      "id": "before",
+      "title": "Avant de commencer",
+      "summary": "Ce qu'il faut avoir sous la main la première fois.",
+      "body": [
+        "Il vous faut quatre choses. La plupart se préparent une seule fois.",
+        "Une PS5 allumée et reliée à une télé. La télé ne sert qu'une fois, pour la préparation.",
+        "Le compte PlayStation que vous utilisez sur la console, pour vous connecter dans cette app.",
+        "Une manette. Le mieux est une DualSense associée au casque. Les manettes Touch fonctionnent aussi.",
+        "Un bon Wi-Fi. Le mieux est d'être près du routeur."
+      ],
+      "open": "console_guide"
+    },
+    {
+      "id": "controller",
+      "title": "Connecter la manette au casque",
+      "summary": "Associez-la au casque, pas à la console. Une manette ne parle qu'à un appareil à la fois.",
+      "body": [
+        "Associez la manette au casque, pas à la console. Une manette ne parle qu'à un appareil à la fois.",
+        "Tant qu'elle est associée au casque, elle n'allume pas la console. Pour la réutiliser sur la console, branchez-la à la console avec le câble USB et appuyez sur le bouton PS.",
+        "Les manettes Touch fonctionnent sans rien associer. Les autres manettes Bluetooth conviennent aussi."
+      ],
+      "steps": [
+        "Manette éteinte, maintenez ensemble le bouton Create (le petit, à gauche du pavé tactile) et le bouton PS jusqu'à ce que la barre lumineuse clignote.",
+        "Sur le Quest, ouvrez les réglages Bluetooth. Choisissez d'associer un nouvel appareil et touchez « DualSense Wireless Controller ».",
+        "La lumière reste allumée. Désormais, pour allumer la manette, appuyez sur le bouton PS en portant le casque."
+      ],
+      "open": "controller_guide"
+    },
+    {
+      "id": "touch",
+      "title": "Jouer avec les manettes Touch",
+      "summary": "Quel bouton du Touch correspond à quel bouton de la PS5.",
+      "body": [
+        "Chaque bouton des manettes Touch envoie un bouton de la PS5 :",
+        "Manette droite : A est Croix. B est Rond. Appuyer sur le stick, c'est R3. Le bouton latéral (grip) est R1. La gâchette est R2.",
+        "Manette gauche : X est Carré. Y est Triangle. Appuyer sur le stick, c'est L3. Le bouton latéral (grip) est L1. La gâchette est L2. Les deux sticks servent de stick gauche et de stick droit.",
+        "Les manettes Touch n'ont ni croix directionnelle (flèches), ni boutons Create, Touchpad, PS et Options. Ils se trouvent sur la barre de l'app, dans la ligne Console : visez-en un et appuyez sur la gâchette.",
+        "Pour ouvrir la barre, touchez le bouton de menu de la manette gauche. Touchez-le de nouveau pour la fermer.",
+        "Pour quitter, maintenez le bouton de menu de la manette gauche environ 2 secondes. Vous pouvez aussi choisir Déconnecter sur la barre."
+      ],
+      "open": "controller_settings"
+    },
+    {
+      "id": "connection",
+      "title": "La connexion ne marche pas",
+      "summary": "Suivez cet ordre.",
+      "body": [
+        "Essayez dans cet ordre. Après chaque étape, essayez de vous reconnecter."
+      ],
+      "steps": [
+        "Vérifiez que la console et cette app utilisent le même compte PlayStation.",
+        "Sur la console, activez la Lecture à distance : Paramètres › Système › Lecture à distance › Activer Lecture à distance.",
+        "La console doit être allumée ou en mode repos. Pour le mode repos, activez les deux options dans Paramètres › Système › Gestion de l'alimentation › Fonctionnalités disponibles en mode repos : « Rester connecté à Internet » et « Autoriser la mise sous tension de la PS5 depuis le réseau ».",
+        "Associez de nouveau la console. Dans l'app, choisissez Supprimer sur la console, puis Associer. Sur la console, ouvrez Paramètres › Système › Lecture à distance › Associer le périphérique et saisissez le code à 8 chiffres.",
+        "Redémarrez complètement la console : éteignez-la vraiment, pas seulement en mode repos, puis rallumez-la. Cela aide souvent.",
+        "Si la console indique que la Lecture à distance est déjà utilisée, fermez l'autre connexion et réessayez. S'il n'y en a pas, redémarrez la console."
+      ],
+      "open": "console_guide"
+    },
+    {
+      "id": "picture",
+      "title": "L'image se fige ou est floue",
+      "summary": "C'est presque toujours une question de Wi-Fi.",
+      "body": [
+        "L'image dépend du réseau entre la console et le casque. Voici ce qui aide, du plus efficace au moins efficace."
+      ],
+      "steps": [
+        "Reliez la PS5 au routeur avec un câble réseau. C'est ce qui aide le plus.",
+        "Connectez le casque au Wi-Fi 5 GHz (ou 6 GHz), près du routeur.",
+        "Mettez en pause les téléchargements sur la console et sur les autres appareils.",
+        "Dans Vidéo, baissez le Débit.",
+        "Dans Vidéo, désactivez la Génération d'images si des défauts apparaissent dans l'image.",
+        "Par Internet, l'image est moins nette qu'à la maison. C'est normal."
+      ],
+      "open": "video_settings"
+    },
+    {
+      "id": "sound",
+      "title": "Son et chat vocal",
+      "summary": "Ce qui marche et ce qui ne marche pas.",
+      "body": [
+        "Le son du jeu sort par le casque.",
+        "Pour des écouteurs, branchez-les sur le casque ou associez des écouteurs Bluetooth au casque. Les écouteurs Bluetooth peuvent avoir un léger retard.",
+        "Le haut-parleur et la prise écouteurs de la manette ne fonctionnent pas en Bluetooth.",
+        "Le chat vocal est une option encore en test, désactivée au départ. Activez-la dans Manette › Microphone ; l'app demande d'abord l'autorisation.",
+        "Chaque jeu démarre avec le microphone en muet. Pour parler, ouvrez la barre et, dans la ligne Console, passez de Muet à Parler. Appuyez de nouveau pour revenir à Muet.",
+        "Avec des haut-parleurs, vos interlocuteurs peuvent entendre de l'écho : des écouteurs aident. Le microphone repasse en muet quand vous quittez le jeu ou retirez le casque."
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "Quand vous avez fini",
+      "summary": "Comment fermer, et comment mettre la console en repos.",
+      "body": [
+        "Mode repos, dans la ligne Console de la barre, met la console en mode repos et ferme le jeu. Il demande un second appui pour confirmer.",
+        "Déconnecter ferme seulement le jeu et laisse la console telle quelle.",
+        "La console passe aussi en mode repos toute seule après le délai réglé dans ses paramètres d'économie d'énergie.",
+        "Ou depuis le menu de la console elle-même : maintenez le bouton PS (avec les manettes Touch, choisissez PS sur la barre), ouvrez l'option d'alimentation, puis choisissez le mode repos.",
+        "Pour éteindre la manette, maintenez le bouton PS jusqu'à ce que la lumière s'éteigne. Cela prend environ 10 secondes, parfois un peu plus."
+      ]
+    },
+    {
+      "id": "blocked",
+      "title": "Ce que la Lecture à distance n'affiche pas",
+      "summary": "Ces limites viennent de la console, pas de l'app.",
+      "body": [
+        "Les apps de vidéo et de musique (Netflix, YouTube, Disney+ et d'autres) et les disques Blu-ray ou DVD ne s'affichent pas.",
+        "Les jeux PS VR2 ne fonctionnent pas.",
+        "Dans certains jeux, certaines images ne s'affichent pas."
+      ]
+    },
+    {
+      "id": "tv",
+      "title": "La télé s'allume toute seule",
+      "summary": "La console allume la télé quand elle se réveille.",
+      "body": [
+        "Pour l'éviter, changez une option sur la console.",
+        "Ouvrez Paramètres › Système › HDMI et désactivez l'option qui allume la télé en même temps que la console."
+      ]
+    },
+    {
+      "id": "away",
+      "title": "Jouer hors de chez vous",
+      "summary": "Sans code.",
+      "body": [
+        "La console apparaît toute seule sous « Par Internet ». Il n'y a pas de code.",
+        "La console doit être allumée, ou en mode repos avec « Rester connecté à Internet » activé.",
+        "L'image est moins nette et les commandes répondent un peu plus tard qu'à la maison.",
+        "Certains réseaux bloquent ce type de connexion : hôtels, lieux de travail et données mobiles. Dans ce cas, l'app n'y peut rien."
+      ]
+    },
+    {
+      "id": "account",
+      "title": "Mon compte et mon mot de passe",
+      "summary": "Qui voit quoi.",
+      "body": [
+        "Vous vous connectez sur la page de Sony. L'app ne voit pas votre mot de passe.",
+        "L'app utilise la Lecture à distance de la console elle-même.",
+        "Farsofa est indépendante. Elle n'est ni affiliée à Sony ni approuvée par Sony."
+      ]
+    },
+    {
+      "id": "permission",
+      "title": "Pourquoi l'app demande l'accès aux appareils à proximité",
+      "summary": "C'est pour parler à la manette en Bluetooth.",
+      "body": [
+        "L'app s'en sert pour parler à une DualSense en Bluetooth : gâchettes adaptatives, lumières et vibration détaillée.",
+        "Sans cet accès, la manette fonctionne quand même : boutons, sticks, mouvement et pavé tactile. Seuls ces extras manquent.",
+        "Vous pouvez l'autoriser plus tard dans les paramètres du Quest, dans les autorisations de cette app (partie confidentialité)."
+      ]
+    },
+    {
+      "id": "report",
+      "title": "Un problème est survenu",
+      "summary": "Envoyez un rapport d'erreur.",
+      "body": [
+        "L'app garde sur le casque un journal technique de vos dernières parties. L'envoyer aide à trouver le problème.",
+        "Inclus dans le rapport : modèle du casque, version de l'app, durées et erreurs de connexion.",
+        "Non inclus : votre compte, votre mot de passe, images du jeu ou adresses du réseau.",
+        "Rien n'est envoyé tant que vous ne touchez pas Envoyer."
+      ],
+      "steps": [
+        "Touchez « Envoyer un rapport d'erreur », ci-dessous.",
+        "Touchez Envoyer.",
+        "L'app affiche un code. Si vous écrivez à contato@allbele.com, indiquez ce code pour que nous retrouvions votre rapport."
+      ],
+      "open": "report"
+    }
+  ]
+}

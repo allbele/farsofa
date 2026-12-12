@@ -1,0 +1,176 @@
+{
+  "version": 2,
+  "min_app": 0,
+  "notice": null,
+  "topics": [
+    {
+      "id": "before",
+      "title": "Bevor es losgeht",
+      "summary": "Was du beim ersten Mal brauchst.",
+      "body": [
+        "Du brauchst vier Dinge. Das meiste richtest du nur einmal ein.",
+        "Eine eingeschaltete PS5, die an einen Fernseher angeschlossen ist. Den Fernseher brauchst du nur einmal, für die Einrichtung.",
+        "Das PlayStation-Konto, das du auf der Konsole nutzt, für die Anmeldung in dieser App.",
+        "Einen Controller. Am besten ist ein DualSense, der mit dem Headset gekoppelt ist. Die Touch-Controller funktionieren auch.",
+        "Ein gutes WLAN. Am besten in der Nähe des Routers."
+      ],
+      "open": "console_guide"
+    },
+    {
+      "id": "controller",
+      "title": "Den Controller mit dem Headset verbinden",
+      "summary": "Kopple ihn mit dem Headset, nicht mit der Konsole. Ein Controller spricht immer nur mit einem Gerät.",
+      "body": [
+        "Kopple den Controller mit dem Headset, nicht mit der Konsole. Ein Controller spricht immer nur mit einem Gerät.",
+        "Solange er mit dem Headset gekoppelt ist, schaltet er die Konsole nicht ein. Um ihn wieder an der Konsole zu nutzen, verbinde ihn per USB-Kabel mit der Konsole und drücke die PS-Taste.",
+        "Die Touch-Controller funktionieren ohne Kopplung. Andere Bluetooth-Controller funktionieren auch."
+      ],
+      "steps": [
+        "Halte bei ausgeschaltetem Controller die Create-Taste (die kleine links vom Touchpad) und die PS-Taste gleichzeitig gedrückt, bis die Leuchtleiste blinkt.",
+        "Öffne am Quest die Bluetooth-Einstellungen. Starte die Kopplung eines neuen Geräts und tippe auf „DualSense Wireless Controller“.",
+        "Das Licht leuchtet jetzt dauerhaft. Ab jetzt schaltest du den Controller ein, indem du mit aufgesetztem Headset die PS-Taste drückst."
+      ],
+      "open": "controller_guide"
+    },
+    {
+      "id": "touch",
+      "title": "Mit den Touch-Controllern spielen",
+      "summary": "Welche Touch-Taste welcher PS5-Taste entspricht.",
+      "body": [
+        "Jede Touch-Taste sendet eine PS5-Taste:",
+        "Rechter Controller: A ist Kreuz. B ist Kreis. Den Stick drücken ist R3. Die Grifftaste (Grip) ist R1. Der Trigger ist R2.",
+        "Linker Controller: X ist Quadrat. Y ist Dreieck. Den Stick drücken ist L3. Die Grifftaste (Grip) ist L1. Der Trigger ist L2. Die beiden Sticks dienen als linker und rechter Stick.",
+        "Die Touch-Controller haben kein Steuerkreuz (Pfeile) und keine Tasten für Create, Touchpad, PS und Options. Diese findest du im Bedienfeld der App, in der Zeile Konsole: Zeig auf eine Taste und zieh den Trigger.",
+        "Um das Bedienfeld zu öffnen, tippe auf die Menütaste am linken Controller. Tippe noch einmal, um es zu schließen.",
+        "Zum Beenden hältst du die Menütaste am linken Controller etwa 2 Sekunden gedrückt. Du kannst auch im Bedienfeld Trennen wählen."
+      ],
+      "open": "controller_settings"
+    },
+    {
+      "id": "connection",
+      "title": "Die Verbindung klappt nicht",
+      "summary": "Geh die Punkte der Reihe nach durch.",
+      "body": [
+        "Probiere es in dieser Reihenfolge. Versuch nach jedem Schritt, dich neu zu verbinden."
+      ],
+      "steps": [
+        "Prüfe, ob die Konsole und diese App dasselbe PlayStation-Konto nutzen.",
+        "Schalte an der Konsole Remote Play ein: Einstellungen › System › Remote Play › Remote Play aktivieren.",
+        "Die Konsole muss eingeschaltet oder im Ruhemodus sein. Für den Ruhemodus schaltest du beide Optionen unter Einstellungen › System › Energie sparen › Im Ruhemodus verfügbare Funktionen ein: „Mit dem Internet verbunden bleiben“ und „Einschalten der PS5 aus dem Netzwerk aktivieren“.",
+        "Kopple die Konsole neu. Wähle in der App bei der Konsole Entfernen und dann Koppeln. Öffne an der Konsole Einstellungen › System › Remote Play › Gerät koppeln und gib den 8-stelligen Code ein.",
+        "Starte die Konsole ganz neu: komplett ausschalten, nicht nur in den Ruhemodus, und wieder einschalten. Das hilft oft.",
+        "Wenn die Konsole meldet, dass Remote Play schon verwendet wird, beende die andere Verbindung und versuch es noch einmal. Gibt es keine andere, starte die Konsole neu."
+      ],
+      "open": "console_guide"
+    },
+    {
+      "id": "picture",
+      "title": "Das Bild ruckelt oder ist unscharf",
+      "summary": "Meistens liegt es am WLAN.",
+      "body": [
+        "Das Bild hängt vom Netzwerk zwischen Konsole und Headset ab. Diese Tipps helfen, der wirksamste zuerst."
+      ],
+      "steps": [
+        "Verbinde die PS5 per Netzwerkkabel mit dem Router. Das hilft am meisten.",
+        "Verbinde das Headset mit dem 5-GHz-WLAN (oder 6 GHz) und bleib nah am Router.",
+        "Pausiere Downloads auf der Konsole und auf anderen Geräten.",
+        "Senke unter Video die Bitrate.",
+        "Schalte unter Video die Zwischenbildberechnung aus, wenn Fehler im Bild auftauchen.",
+        "Übers Internet ist das Bild weniger scharf als zu Hause. Das ist normal."
+      ],
+      "open": "video_settings"
+    },
+    {
+      "id": "sound",
+      "title": "Ton und Sprachchat",
+      "summary": "Was geht und was nicht.",
+      "body": [
+        "Der Ton des Spiels kommt aus dem Headset.",
+        "Kopfhörer schließt du ans Headset an, oder du koppelst Bluetooth-Kopfhörer mit dem Headset. Bluetooth-Kopfhörer können etwas verzögert sein.",
+        "Der Lautsprecher und die Kopfhörerbuchse des Controllers funktionieren per Bluetooth nicht.",
+        "Der Sprachchat ist eine Option, die noch im Test ist, und zunächst aus. Schalte ihn unter Controller › Mikrofon ein; die App fragt vorher nach der Erlaubnis.",
+        "Jedes Spiel startet mit stummgeschaltetem Mikrofon. Zum Sprechen öffnest du das Bedienfeld und schaltest in der Zeile Konsole von Stumm auf Mic an. Drück noch einmal, um wieder auf Stumm zu schalten.",
+        "Mit Lautsprechern hören die, mit denen du sprichst, vielleicht ein Echo: Kopfhörer helfen. Das Mikrofon wird wieder stummgeschaltet, wenn du das Spiel verlässt oder das Headset abnimmst."
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "Wenn du fertig bist",
+      "summary": "Wie du beendest und die Konsole in den Ruhemodus versetzt.",
+      "body": [
+        "Ruhemodus, in der Zeile Konsole des Bedienfelds, versetzt die Konsole in den Ruhemodus und schließt das Spiel. Zur Bestätigung musst du ein zweites Mal drücken.",
+        "Trennen schließt nur das Spiel und lässt die Konsole, wie sie ist.",
+        "Die Konsole geht auch von selbst in den Ruhemodus, nach der Zeit, die in ihren Energiespar-Einstellungen festgelegt ist.",
+        "Oder über das Menü der Konsole selbst: PS-Taste gedrückt halten (mit den Touch-Controllern im Bedienfeld PS wählen), dann die Energie-Option öffnen und den Ruhemodus wählen.",
+        "Um den Controller auszuschalten, halte die PS-Taste gedrückt, bis das Licht ausgeht. Das dauert etwa 10 Sekunden, manchmal etwas länger."
+      ]
+    },
+    {
+      "id": "blocked",
+      "title": "Was Remote Play nicht zeigt",
+      "summary": "Diese Grenzen kommen von der Konsole, nicht von der App.",
+      "body": [
+        "Video- und Musik-Apps (Netflix, YouTube, Disney+ und andere) sowie Blu-ray- oder DVD-Discs werden nicht angezeigt.",
+        "PS VR2-Spiele funktionieren nicht.",
+        "In manchen Spielen werden einige Bilder nicht angezeigt."
+      ]
+    },
+    {
+      "id": "tv",
+      "title": "Der Fernseher geht von selbst an",
+      "summary": "Die Konsole schaltet den Fernseher ein, wenn sie aufwacht.",
+      "body": [
+        "Um das zu verhindern, änderst du eine Option an der Konsole.",
+        "Öffne Einstellungen › System › HDMI und schalte die Option aus, die den Fernseher zusammen mit der Konsole einschaltet."
+      ]
+    },
+    {
+      "id": "away",
+      "title": "Unterwegs spielen",
+      "summary": "Ohne Code.",
+      "body": [
+        "Die Konsole erscheint von selbst unter „Über das Internet“. Es gibt keinen Code.",
+        "Die Konsole muss eingeschaltet oder im Ruhemodus sein, mit eingeschalteter Option „Mit dem Internet verbunden bleiben“.",
+        "Das Bild ist weniger scharf, und die Eingaben kommen etwas später an als zu Hause.",
+        "Manche Netzwerke blockieren diese Art von Verbindung: Hotels, Arbeitsplätze und mobile Daten. Dann kann die App nichts tun."
+      ]
+    },
+    {
+      "id": "account",
+      "title": "Mein Konto und mein Passwort",
+      "summary": "Wer was sieht.",
+      "body": [
+        "Du meldest dich auf der Seite von Sony an. Die App sieht dein Passwort nicht.",
+        "Die App nutzt das Remote Play der Konsole selbst.",
+        "Farsofa ist unabhängig. Es ist nicht mit Sony verbunden und wird nicht von Sony unterstützt."
+      ]
+    },
+    {
+      "id": "permission",
+      "title": "Warum die App Zugriff auf Geräte in der Nähe möchte",
+      "summary": "Damit sie per Bluetooth mit dem Controller sprechen kann.",
+      "body": [
+        "Die App nutzt den Zugriff, um per Bluetooth mit einem DualSense zu sprechen: adaptive Trigger, Lichter und detaillierte Vibration.",
+        "Ohne den Zugriff funktioniert der Controller trotzdem: Tasten, Sticks, Bewegung und Touchpad. Nur diese Extras fehlen.",
+        "Du kannst es später in den Einstellungen des Quest erlauben, bei den Berechtigungen dieser App (im Bereich Datenschutz)."
+      ]
+    },
+    {
+      "id": "report",
+      "title": "Etwas ist schiefgelaufen",
+      "summary": "Sende einen Fehlerbericht.",
+      "body": [
+        "Die App führt auf dem Headset ein technisches Protokoll deiner letzten Spielsitzungen. Wenn du es sendest, hilft das, das Problem zu finden.",
+        "Im Bericht enthalten: Headset-Modell, App-Version, Zeiten und Verbindungsfehler.",
+        "Nicht enthalten: dein Konto, dein Passwort, Spielbilder oder Netzwerkadressen.",
+        "Es wird nichts gesendet, solange du nicht auf Senden tippst."
+      ],
+      "steps": [
+        "Tippe unten auf „Fehlerbericht senden“.",
+        "Tippe auf Senden.",
+        "Die App zeigt einen Code. Wenn du an contato@allbele.com schreibst, nenne diesen Code, damit wir deinen Bericht finden."
+      ],
+      "open": "report"
+    }
+  ]
+}

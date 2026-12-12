@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cancel">Abbrechen</string>
+
+    <string name="welcome_body">Spiel die Games deiner Konsole auf einem riesigen Bildschirm im Headset, bei ausgeschaltetem Fernseher. Du meldest dich einmal mit deinem Konto an und die App findet die Konsole von selbst.</string>
+    <string name="welcome_sign_in">Mit PlayStation-Konto anmelden</string>
+    <string name="sign_in_failed">Die Anmeldung hat nicht geklappt. Prüfe, ob das Headset Internet hat, und versuch es noch einmal.</string>
+    <string name="sign_out">Abmelden</string>
+    <string name="login_title">Mit PlayStation-Konto anmelden</string>
+
+    <string name="consoles_title">Deine Konsolen</string>
+    <string name="consoles_searching">Suche die Konsole in deinem WLAN…</string>
+    <string name="consoles_searching_hint">Die Konsole muss eingeschaltet oder im Ruhemodus (oranges Licht) sein und im selben WLAN wie das Headset. Zum ersten Mal hier? Tippe auf „Konsole vorbereiten“.</string>
+    <string name="console_ready">Eingeschaltet</string>
+    <string name="console_standby">Im Ruhemodus (oranges Licht)</string>
+    <string name="console_offline">In diesem WLAN nicht gefunden</string>
+    <string name="console_waking">Wird eingeschaltet…</string>
+    <string name="console_pair">Koppeln</string>
+    <string name="console_play">Spielen</string>
+    <string name="console_wake_and_play">Einschalten und spielen</string>
+    <string name="console_forget">Entfernen</string>
+    <string name="console_rename">Umbenennen</string>
+    <string name="rename_title">Diese Konsole umbenennen</string>
+    <string name="rename_hint">Der Name gilt nur in dieser App; die Konsole behält ihren eigenen.</string>
+    <string name="rename_save">Speichern</string>
+    <string name="wake_timeout">Die Konsole hat sich nicht von selbst eingeschaltet. Schalte sie am Gerät ein und versuch es noch einmal.</string>
+
+    <string name="pair_title">Mit %1$s koppeln</string>
+    <string name="pair_steps">Das ist nur einmal nötig. Öffne am Fernseher mit dem Controller der Konsole Einstellungen › System › Remote Play › Gerät koppeln. Es erscheint ein 8-stelliger Code: Gib ihn hier ein.</string>
+    <string name="pair_code_label">8-stelliger Code</string>
+    <string name="pair_failed">Das hat nicht geklappt. Prüfe die Ziffern und ob die Konsole mit demselben PlayStation-Konto angemeldet ist wie hier. Der Code ändert sich bei jedem Versuch.</string>
+
+    <string name="stream_connecting">Verbinde…</string>
+    <string name="stream_exit_hint">Zum Beenden: L1 + R1 + Options gedrückt halten</string>
+    <string name="stream_failed_start">Verbindung zur Konsole fehlgeschlagen.</string>
+    <string name="stream_ended_error">Die Verbindung wurde unterbrochen: %1$s</string>
+    <string name="stream_login_pin_title">Gib den 4-stelligen Passcode deines Profils auf der Konsole ein</string>
+    <string name="stream_login_pin_incorrect">Falscher Passcode. Versuch es noch einmal</string>
+    <string name="immersive_failed">Der Immersive-Bildschirm konnte nicht gestartet werden.</string>
+    <string name="welcome_browser_sign_in">Die Anmeldeseite lädt nicht? Melde dich über den Browser an</string>
+    <string name="browser_login_title">Über den Browser anmelden</string>
+    <string name="browser_login_step_1">1. Öffne die Anmeldeseite im Browser und melde dich an. Danach landest du auf einer leeren Seite.</string>
+    <string name="browser_login_open">Browser öffnen</string>
+    <string name="browser_login_step_2">2. Kopiere die Adresse dieser leeren Seite aus der Adressleiste und füge sie hier ein.</string>
+    <string name="browser_login_address_label">Adresse der leeren Seite</string>
+    <string name="browser_login_rejected">Das ist nicht die Adresse der letzten Seite. Sie beginnt mit https://remoteplay.dl.playstation.net</string>
+    <string name="browser_login_continue">Weiter</string>
+    <string name="immersive_hint">PS kurz: Bildschirm anpassen  ·  PS halten: Konsolenmenü  ·  Beenden: L1 + R1 + Options halten</string>
+    <string name="bar_save_preset">+ Speichern</string>
+    <string name="bar_remove_preset">%1$s löschen</string>
+    <string name="bar_preset_base">Bildschirm</string>
+    <string name="preset_sofa">Sofa</string>
+    <string name="preset_cinema">Kino</string>
+    <string name="preset_desk">Schreibtisch</string>
+    <string name="bar_size">Größe</string>
+    <string name="bar_distance">Abstand</string>
+    <string name="bar_shape">FORM</string>
+    <string name="bar_shape_flat">Flach</string>
+    <string name="bar_shape_curved">Gebogen</string>
+    <string name="bar_background">HINTERGRUND</string>
+    <string name="bar_background_room">Raum</string>
+    <string name="bar_background_dark">Dunkel</string>
+    <string name="bar_leave">Trennen</string>
+    <string name="bar_close">Schließen</string>
+    <string name="bar_position">POSITION</string>
+    <string name="bar_position_fixed">Fest</string>
+    <string name="bar_position_follow">Folgt mir</string>
+    <string name="bar_reset_presets">Zurücksetzen</string>
+    <string name="bar_reset_confirm">Bestätigen?</string>
+    <string name="rest_button">Ruhemodus</string>
+    <string name="bar_backspace">Löschen</string>
+    <string name="streaming_notice">Das Bild kommt von deiner eigenen Konsole. Dafür brauchst du ein schnelles, stabiles WLAN; am besten in der Nähe des Routers.</string>
+    <string name="controller_title">Optionen</string>
+    <string name="controller_intro">Die ersten vier gelten für einen DualSense (den PS5-Controller), der per Bluetooth mit dem Headset verbunden ist. Sie wirken ab dem nächsten Verbinden mit der Konsole.</string>
+    <string name="controller_triggers">Adaptive Trigger</string>
+    <string name="controller_triggers_detail">Die Trigger L2 und R2 werden steif oder vibrieren, je nach Spiel, wie auf der Konsole.</string>
+    <string name="controller_lights">Controller-Licht</string>
+    <string name="controller_lights_detail">Das Licht am Controller wechselt die Farbe wie auf der Konsole.</string>
+    <string name="controller_motion">Bewegung und Touchpad</string>
+    <string name="controller_motion_detail">Für Spiele, in denen du den Controller neigst oder über das Touchpad wischst.</string>
+    <string name="controller_haptics">Detaillierte Vibration (im Test)</string>
+    <string name="controller_haptics_detail">Die feinere Vibration von PS5-Spielen. Noch in Arbeit: Sie kann verzögert sein oder sich rau anfühlen.</string>
+    <string name="controller_done">Fertig</string>
+    <string name="option_smooth">Zwischenbildberechnung (experimentell)</string>
+    <string name="option_smooth_detail">Experimentell. Berechnet Zwischenbilder für Spiele, die mit 30 Bildern pro Sekunde laufen, und macht sie flüssiger. Spiele, die schon mit 60 laufen, bleiben unverändert. Es können Fehler auftreten: Bei schneller Bewegung können die Ränder wackeln.</string>
+    <string name="option_ambient">Umgebungslicht</string>
+    <string name="option_ambient_detail">Ein schmaler Rahmen um den Bildschirm, und die Farben des Bildes leuchten sanft um ihn herum.</string>
+    <string-array name="pad_controls">
+        <item>Kreuz</item>
+        <item>Kreis</item>
+        <item>Quadrat</item>
+        <item>Dreieck</item>
+        <item>Steuerkreuz links</item>
+        <item>Steuerkreuz rechts</item>
+        <item>Steuerkreuz oben</item>
+        <item>Steuerkreuz unten</item>
+        <item>L1</item>
+        <item>R1</item>
+        <item>L3 (linken Stick drücken)</item>
+        <item>R3 (rechten Stick drücken)</item>
+        <item>Options</item>
+        <item>Create</item>
+        <item>Touchpad-Klick</item>
+        <item>PS</item>
+        <item>L2</item>
+        <item>R2</item>
+        <item>Linker Stick: nach rechts</item>
+        <item>Linker Stick: nach unten</item>
+        <item>Rechter Stick: nach rechts</item>
+        <item>Rechter Stick: nach unten</item>
+    </string-array>
+    <string name="pad_learn_open">Anderes Gamepad einrichten</string>
+    <string name="pad_learn_title">Gamepad-Tasten</string>
+    <string name="pad_learn_waiting">Für ein Gamepad, das kein PlayStation-Gamepad ist oder dessen Tasten vertauscht sind. Drücke eine beliebige Taste, um zu beginnen.</string>
+    <string name="pad_learn_prompt">Drücke an deinem Gamepad:</string>
+    <string name="pad_learn_step">%1$d von %2$d</string>
+    <string name="pad_learn_skip">Überspringen</string>
+    <string name="pad_learn_reset">Zurück zum Standard</string>
+    <string name="pad_learn_done">Fertig. Die App merkt sich dieses Gamepad.</string>
+    <string name="bar_options">Videoeinstellungen</string>
+    <string name="bar_console_mark">CONTROLLER</string>
+    <string name="bar_options_back">Zurück</string>
+    <string name="bar_options_hint">Wähle, was du ändern willst. Die Zwischenbildberechnung öffnet eine eigene Liste.</string>
+    <string name="bar_option_triggers">Adaptive Trigger</string>
+    <string name="bar_option_lights">Controller-Licht</string>
+    <string name="bar_option_motion">Bewegung und Touchpad</string>
+    <string name="bar_option_haptics">Detaillierte Vibration</string>
+    <string name="bar_option_smooth">Zwischenbildberechnung</string>
+    <string name="bar_option_on">An</string>
+    <string name="stream_connecting_remote">Verbinde über das Internet… das kann bis zu einer Minute dauern</string>
+    <string name="consoles_local">In diesem Netzwerk (bestes Bild, geringste Verzögerung)</string>
+    <string name="consoles_remote">Über das Internet (mehr Verzögerung)</string>
+    <string name="consoles_remote_hint">Zum Spielen unterwegs. Das Bild ist weniger scharf und die Eingaben kommen etwas später an als zu Hause. Die Konsole muss eingeschaltet oder im Ruhemodus sein, mit aktivierter Option „Mit dem Internet verbunden bleiben“.</string>
+    <string name="consoles_remote_loading">Suche die Konsolen in deinem Konto…</string>
+    <string name="consoles_remote_empty">Bei keiner Konsole in deinem Konto ist Remote Play eingeschaltet. Tippe auf „Konsole vorbereiten“.</string>
+    <string name="consoles_remote_error">Dein Konto konnte gerade nicht geprüft werden (%1$s). Prüfe, ob das Headset Internet hat.</string>
+    <string name="consoles_remote_retry">Erneut versuchen</string>
+    <string name="consoles_remote_off">Remote Play ist auf dieser Konsole aus</string>
+    <string name="console_play_remote">Über das Internet spielen</string>
+    <string name="consoles_local_empty">In diesem Netzwerk wurde noch keine Konsole gefunden.</string>
+    <string name="guide_open">Konsole vorbereiten</string>
+    <string name="guide_title">Bevor es losgeht, an der Konsole</string>
+    <string name="guide_intro">Das machst du nur einmal, mit der Konsole am Fernseher. Danach brauchst du den Fernseher nicht mehr.</string>
+    <string name="guide_done">Verstanden</string>
+    <string-array name="guide_steps">
+        <item>Melde dich auf der Konsole mit demselben PlayStation Network-Konto an wie hier.</item>
+        <item>Öffne Einstellungen › System › Remote Play und schalte „Remote Play aktivieren“ ein.</item>
+        <item>Zum Starten aus dem Ruhemodus: Einstellungen › System › Energie sparen › Im Ruhemodus verfügbare Funktionen. Schalte dort „Mit dem Internet verbunden bleiben“ und „Einschalten der PS5 aus dem Netzwerk aktivieren“ ein.</item>
+        <item>In diesem Netzwerk: Sobald die Konsole hier erscheint, tippe auf Koppeln. Öffne an der Konsole Einstellungen › System › Remote Play › Gerät koppeln und gib den angezeigten 8-stelligen Code ein.</item>
+        <item>Unterwegs brauchst du keinen Code: Die Konsole erscheint von selbst unter „Über das Internet“.</item>
+    </string-array>
+    <string name="consoles_local_hint">Nutze das zu Hause, mit dem Headset im selben WLAN wie die Konsole.</string>
+    <string name="quit_restart">Die Konsole hat die Verbindung nicht abgeschlossen. Starte die Konsole neu (ganz ausschalten und wieder einschalten) und versuch es noch einmal.</string>
+    <string name="quit_in_use">Die Konsole meldet, dass Remote Play schon von einem anderen Gerät genutzt wird. Beende die andere Verbindung und versuch es noch einmal. Falls es keine gibt, starte die Konsole neu.</string>
+    <string name="quit_refused">Die Konsole hat die Verbindung abgelehnt. Prüfe, ob Remote Play an der Konsole eingeschaltet ist und ob sie noch mit diesem Headset gekoppelt ist.</string>
+    <string name="quit_version">Die Konsole verlangt eine neuere Version dieser App. Aktualisiere Farsofa.</string>
+    <string name="quit_disconnected">Die Konsole hat die Verbindung beendet. Das passiert, wenn jemand die Konsole mit demselben Konto benutzt.</string>
+    <string name="quit_remote_link">Die Kopplung über das Internet hat nicht geklappt. Prüfe, ob die Konsole mit demselben PlayStation-Konto angemeldet ist wie hier.</string>
+    <string name="quit_other">Die Verbindung wurde unterbrochen. Wenn das öfter passiert, starte die Konsole neu und versuch es noch einmal.</string>
+    <string name="quit_remote_failed">Die Verbindung über das Internet hat nicht geklappt (%1$s). Sieh dir „Konsole vorbereiten“ an; wenn schon alles eingeschaltet ist, starte die Konsole neu und versuch es noch einmal.</string>
+    <string name="report_open">Etwas ist schiefgelaufen? Fehlerbericht senden</string>
+    <string name="report_title">Fehlerbericht senden</string>
+    <string name="report_body">Die App führt auf dem Headset ein technisches Protokoll deiner letzten Spielsitzungen: was funktioniert hat, wo die Verbindung abbrach, wie gut das WLAN war. Wenn du es sendest, hilft das, das Problem zu finden und zu beheben.</string>
+    <string name="report_privacy">Nicht enthalten: dein Konto, dein Passwort, der Name der Konsole, Adressen in deinem Netzwerk. Es wird nichts gesendet, solange du nicht auf Senden tippst.</string>
+    <string name="report_send">Senden</string>
+    <string name="report_failed">Das Senden hat gerade nicht geklappt. Prüfe, ob das Headset Internet hat, und versuch es noch einmal.</string>
+    <string name="report_sent">Bericht gesendet. Das ist sein Code:</string>
+    <string name="report_sent_hint">Wenn du unter contato@allbele.com Hilfe anfragst, nenne diesen Code, damit wir deinen Bericht finden.</string>
+    <string name="bar_option_count">Bildzähler</string>
+    <string name="frame_count">%1$d vom Spiel + %2$d von der App erzeugt (insgesamt %3$d pro Sekunde) · längste Wartezeit %4$d ms</string>
+    <string name="frame_count_off">Die Zwischenbildberechnung ist aus: Es werden nur die Bilder des Spiels gezeigt</string>
+    <string name="welcome_sample">Keine Konsole in der Nähe? Sieh dir den Bildschirm mit einem Beispielbild an</string>
+    <string name="sample_hint">Beispielbild  ·  Menu (linker Controller) oder PS-Taste: Bildschirm anpassen oder zurück</string>
+    <string name="sample_caption">Beispielbild · hier erscheint dein Spiel</string>
+    <string name="quit_never_connected">Diesmal ließ sich keine Verbindung zur Konsole herstellen. Versuch es noch einmal. Wenn es weiter nicht klappt, starte die Konsole neu (ganz ausschalten und wieder einschalten): Das hilft meistens.</string>
+    <string name="quit_console_ended">Die Konsole hat die Verbindung beendet. Vielleicht wurde sie ausgeschaltet oder in den Ruhemodus versetzt.</string>
+    <string name="bar_row_screen">Bildschirm</string>
+    <string name="bar_row_adjust">Anpassen</string>
+    <string name="bar_row_console">Konsole</string>
+    <string name="bar_options_ps_hint">PS halten öffnet direkt das Konsolenmenü, ohne dieses Bedienfeld.</string>
+    <string name="hint_adjust">Bildschirm anpassen</string>
+    <string name="hint_console_menu">Konsolenmenü</string>
+    <string name="hint_leave">Beenden</string>
+    <string name="hint_held">halten</string>
+    <string name="welcome_headline">Deine PS5 auf einem riesigen Bildschirm, vom Sofa aus.</string>
+    <string name="welcome_lead">Melde dich einmal mit deinem PlayStation-Konto an, und die Konsole erscheint von selbst.</string>
+    <string name="welcome_sample_short">Bildschirm ohne Konsole ansehen</string>
+    <string name="browser_login_card1_title">Seite öffnen und im Konto anmelden</string>
+    <string name="browser_login_card1_body">Am Ende landest du auf einer leeren Seite. Das ist so gewollt.</string>
+    <string name="browser_login_card2_title">Adresse dieser leeren Seite kopieren</string>
+    <string name="browser_login_card2_body">Tippe auf die Adressleiste, kopiere alles und füge es hier ein.</string>
+    <string name="browser_login_paste">Adresse hier einfügen</string>
+    <string name="login_notice">Du bist auf der Seite von Sony. Farsofa sieht dein Passwort nicht.</string>
+    <string name="nav_controller">Controller</string>
+    <string name="nav_help">Hilfe</string>
+    <string name="nav_account">Konto</string>
+    <string name="help_title">Hilfe</string>
+    <string name="help_contact">Fragen? Schreib an contato@allbele.com</string>
+    <string name="help_connection">Hilfe bei der Verbindung</string>
+    <string name="help_bt_title">Warum die App Zugriff auf Geräte in der Nähe möchte</string>
+    <string name="help_bt_body">So kann die App per Bluetooth mit deinem DualSense sprechen: adaptive Trigger, Lichter und detaillierte Vibration.\nOhne das funktioniert der Controller trotzdem, nur ohne diese Extras. Als Nächstes fragt das Headset nach deiner Erlaubnis.</string>
+    <string name="help_bt_continue">Weiter</string>
+    <string name="help_bt_later">Jetzt nicht</string>
+    <string name="mic_title">Mikrofon</string>
+    <string name="mic_detail">Für den Sprachchat in Spielen und Partys: Deine Stimme geht an deine Konsole. Jedes Spiel startet stumm. Zum Sprechen öffnest du im Spiel das Bedienfeld und schaltest in der Zeile Konsole von Stumm auf Mic an. Mit Lautsprechern hören andere vielleicht ein Echo: Nimm Kopfhörer.</string>
+    <string name="mic_rationale_title">Warum die App das Mikrofon möchte</string>
+    <string name="mic_rationale_body">So erreicht deine Stimme die Konsole, für den Sprachchat in Spielen und Partys. Sie geht nur an deine eigene Konsole und nur, solange das Mikrofon an ist.\nAls Nächstes fragt das Headset nach deiner Erlaubnis.</string>
+    <string name="mic_rationale_continue">Weiter</string>
+    <string name="mic_rationale_later">Jetzt nicht</string>
+    <string name="mic_bar_muted">Stumm</string>
+    <string name="mic_bar_open">Mic an</string>
+    <string name="help_need_title">Das brauchst du</string>
+    <string name="help_need_1">Eine PS5 und einen Fernseher, nur für die erste Einrichtung</string>
+    <string name="help_need_2">Das PlayStation-Konto, das du auf der Konsole nutzt</string>
+    <string name="help_need_3">Einen mit dem Headset gekoppelten Controller oder die Touch-Controller</string>
+    <string name="help_back">Zurück</string>
+    <string name="account_title">Konto</string>
+    <string name="account_body">Du bist mit deinem PlayStation-Konto angemeldet.</string>
+    <string name="consoles_searching_title">Suche nach Konsolen in diesem Netzwerk</string>
+    <string name="consoles_searching_body">Schalte die PS5 ein oder lass sie im Ruhemodus, im selben WLAN wie das Headset. Sie erscheint hier von selbst.</string>
+    <string name="consoles_searching_short">Suche…</string>
+    <string name="console_status_unlinked">%1$s. Noch nicht gekoppelt</string>
+    <string name="console_remote_status">Nicht in diesem Netzwerk. Muss eingeschaltet oder im Ruhemodus sein</string>
+    <string name="notice_title">Die Verbindung hat nicht geklappt</string>
+    <string name="notice_other">Andere Ursachen</string>
+    <string name="pair_intro">Öffne an der Konsole diesen Pfad und gib hier den 8-stelligen Code ein, der erscheint.</string>
+    <string name="path_settings">Einstellungen</string>
+    <string name="path_system">System</string>
+    <string name="path_remote_play">Remote Play</string>
+    <string name="path_link_device">Gerät koppeln</string>
+    <string name="path_power_saving">Energie sparen</string>
+    <string name="path_rest_features">Im Ruhemodus verfügbare Funktionen</string>
+    <string name="path_enable_remote">Remote Play aktivieren</string>
+    <string name="controller_subtitle">Gilt für einen DualSense, der mit dem Headset gekoppelt ist, ab dem nächsten Spiel.</string>
+    <string name="controller_haptics_title">Detaillierte Vibration</string>
+    <string name="chip_testing">im Test</string>
+    <string name="controller_deadzone">Totzone der Sticks</string>
+    <string name="controller_deadzone_detail">Erhöhe sie, wenn die Figur von selbst läuft.</string>
+    <string name="guide_card1_title">Dasselbe Konto</string>
+    <string name="guide_card2_title">Remote Play einschalten</string>
+    <string name="guide_card3_title">Konsole aus dem Ruhemodus wecken lassen</string>
+    <string name="guide_card3_body">Schalte beide Optionen ein, damit sich die Konsole von selbst einschaltet.</string>
+    <string name="guide_card4_title">In diesem Netzwerk koppeln</string>
+    <string name="guide_card4_body">Sobald die Konsole hier erscheint, wähle Koppeln und gib den 8-stelligen Code ein.</string>
+    <string name="guide_note_title">Außer Haus gibt es keinen Code.</string>
+    <string name="guide_note_body">Die Konsole erscheint von selbst als „Über das Internet spielen“.</string>
+    <string name="report_headline">Etwas ist schiefgelaufen?</string>
+    <string name="report_included_title">Im Bericht enthalten</string>
+    <string name="report_included">Headset-Modell, App-Version, Zeiten und Verbindungsfehler.</string>
+    <string name="report_excluded_title">Nicht enthalten</string>
+    <string name="report_excluded">Dein Konto, Passwort, Spielbilder oder Netzwerkadressen.</string>
+    <string name="settings_picture">Bild</string>
+    <string name="settings_controller">Controller</string>
+    <string name="option_bitrate">Bitrate</string>
+    <string name="option_bitrate_detail">Wie viel die Konsole sendet. Senken, wenn das Bild stockt; erhöhen bei starkem WLAN.</string>
+    <string name="option_bitrate_auto">Automatisch</string>
+    <string name="option_bitrate_value">%1$d Mbit/s</string>
+    <string name="option_sharpen">Schärfe</string>
+    <string name="option_sharpen_detail">Hebt feine Details im Bild hervor.</string>
+    <string name="option_sharpen_off">Aus</string>
+    <string name="option_sharpen_low">Leicht</string>
+    <string name="option_sharpen_mid">Mittel</string>
+    <string name="option_sharpen_high">Stark</string>
+    <string name="option_hdr">HDR</string>
+    <string name="option_hdr_detail">Fordert das HDR-Bild der Konsole an (10 Bit) und passt es an den Bildschirm des Headsets an. HDR muss an der Konsole eingeschaltet sein.</string>
+    <string name="nav_video">Video</string>
+    <string name="video_subtitle">Gelten ab dem nächsten Spiel, das du startest.</string>
+    <string name="stream_reconnecting">Verbindung wird neu aufgebaut…</string>
+    <string name="stream_hdr_on">HDR wird eingeschaltet…</string>
+    <string name="stream_hdr_off">HDR wird ausgeschaltet…</string>
+
+    <!-- Connecting a controller to the headset -->
+    <string name="padguide_title">Verbinde deinen Controller mit dem Headset</string>
+    <string name="padguide_badge">Controller verbunden: %1$s</string>
+    <string name="padguide_step1_title">Versetze den Controller in den Kopplungsmodus</string>
+    <string name="padguide_step1_body">Halte bei ausgeschaltetem Controller die Create-Taste (die kleine links vom Touchpad) und die PS-Taste gleichzeitig gedrückt, bis die Leuchtleiste blinkt.</string>
+    <string name="padguide_step2_title">Kopple ihn im Bluetooth des Headsets</string>
+    <string name="padguide_step2_body">Öffne mit der Schaltfläche unten die Bluetooth-Einstellungen des Headsets. Starte die Kopplung eines neuen Geräts und tippe auf „DualSense Wireless Controller“.</string>
+    <string name="padguide_open_bluetooth">Bluetooth-Einstellungen öffnen</string>
+    <string name="padguide_step3_title">Spielen</string>
+    <string name="padguide_step3_body">Das Licht leuchtet jetzt dauerhaft. Ab jetzt schaltest du den Controller ein, indem du mit aufgesetztem Headset die PS-Taste drückst. Steht die Konsole in einem anderen Raum oder bist du unterwegs, klappt es genauso: Der Controller spricht mit dem Headset.</string>
+    <string name="padguide_note_title">Nicht mit der Konsole verbunden.</string>
+    <string name="padguide_note_body">Ein Controller spricht immer nur mit einem Gerät. Solange er mit dem Headset gekoppelt ist, schaltet er die Konsole nicht ein. Um ihn wieder an der Konsole zu nutzen, verbinde ihn einmal per USB-Kabel mit der Konsole und drücke die PS-Taste.</string>
+    <string name="padguide_other">Andere Bluetooth-Controller funktionieren auch. Die Touch-Controller funktionieren ohne Kopplung.</string>
+    <string name="padguide_menu">Controller verbinden</string>
+    <string name="padguide_next">Weiter: Controller verbinden</string>
+    <string name="padguide_warn_title">Kein Controller mit dem Headset verbunden</string>
+    <string name="padguide_warn_body">Kopple den Controller mit dem Headset, nicht mit der Konsole.\nOder spiel mit den Touch-Controllern.</string>
+    <string name="padguide_warn_how">So verbindest du ihn</string>
+    <string name="padguide_warn_touch">Mit Touch-Controllern spielen</string>
+</resources>

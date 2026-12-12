@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cancel">キャンセル</string>
+
+    <string name="welcome_body">本体のゲームを、ヘッドセットの中の大画面で遊べます。テレビは消したままで大丈夫です。アカウントでサインインするのは1回だけ。あとはアプリが本体を自動で見つけます。</string>
+    <string name="welcome_sign_in">PlayStationアカウントでサインイン</string>
+    <string name="sign_in_failed">サインインできませんでした。ヘッドセットがインターネットにつながっているか確認して、もう一度お試しください。</string>
+    <string name="sign_out">サインアウト</string>
+    <string name="login_title">PlayStationアカウントでサインイン</string>
+
+    <string name="consoles_title">お持ちの本体</string>
+    <string name="consoles_searching">Wi-Fiで本体を探しています…</string>
+    <string name="consoles_searching_hint">本体の電源が入っているか、レストモード（オレンジ色のランプ）で、ヘッドセットと同じWi-Fiにつながっている必要があります。はじめての方は「本体の準備のしかた」をタップしてください。</string>
+    <string name="console_ready">電源オン</string>
+    <string name="console_standby">レストモード（オレンジ色のランプ）</string>
+    <string name="console_offline">このWi-Fiで見つかりません</string>
+    <string name="console_waking">起動しています…</string>
+    <string name="console_pair">ペアリング</string>
+    <string name="console_play">プレイ</string>
+    <string name="console_wake_and_play">起動してプレイ</string>
+    <string name="console_forget">削除</string>
+    <string name="console_rename">名前を変更</string>
+    <string name="rename_title">この本体の名前を変更</string>
+    <string name="rename_hint">この名前はこのアプリ内だけで使われます。本体の名前は変わりません。</string>
+    <string name="rename_save">保存</string>
+    <string name="wake_timeout">本体が自動で起動しませんでした。本体のボタンで電源を入れて、もう一度お試しください。</string>
+
+    <string name="pair_title">%1$sとペアリング</string>
+    <string name="pair_steps">この操作は1回だけです。テレビの画面で、本体のコントローラーを使って［設定］ › ［システム］ › ［リモートプレイ］ › ［機器をペアリング］を開きます。表示される8桁の番号を、ここに入力してください。</string>
+    <string name="pair_code_label">8桁の番号</string>
+    <string name="pair_failed">うまくいきませんでした。番号に間違いがないか、本体がここで使ったのと同じPlayStationアカウントになっているかを確認してください。番号は試すたびに変わります。</string>
+
+    <string name="stream_connecting">接続しています…</string>
+    <string name="stream_exit_hint">終了するには、L1 + R1 + OPTIONSを長押し</string>
+    <string name="stream_failed_start">本体に接続できませんでした。</string>
+    <string name="stream_ended_error">接続が切れました：%1$s</string>
+    <string name="stream_login_pin_title">本体のプロフィールの4桁のパスコードを入力してください</string>
+    <string name="stream_login_pin_incorrect">パスコードが違います。もう一度入力してください</string>
+    <string name="immersive_failed">没入画面を開始できませんでした。</string>
+    <string name="welcome_browser_sign_in">サインインのページが開かない場合は、ブラウザを使います</string>
+    <string name="browser_login_title">ブラウザでサインイン</string>
+    <string name="browser_login_step_1">1. ブラウザでサインインのページを開いて、サインインします。終わると白紙のページが表示されます。</string>
+    <string name="browser_login_open">ブラウザを開く</string>
+    <string name="browser_login_step_2">2. その白紙のページのアドレスをアドレスバーからコピーして、ここに貼り付けてください。</string>
+    <string name="browser_login_address_label">白紙のページのアドレス</string>
+    <string name="browser_login_rejected">最後のページのアドレスではありません。https://remoteplay.dl.playstation.net で始まるアドレスです</string>
+    <string name="browser_login_continue">続ける</string>
+    <string name="immersive_hint">PSを短く押す：画面の調整  ·  PSを長押し：本体のメニュー  ·  終了：L1 + R1 + OPTIONSを長押し</string>
+    <string name="bar_save_preset">+ この画面を保存</string>
+    <string name="bar_remove_preset">%1$sを削除</string>
+    <string name="bar_preset_base">画面</string>
+    <string name="preset_sofa">ソファ</string>
+    <string name="preset_cinema">シネマ</string>
+    <string name="preset_desk">デスク</string>
+    <string name="bar_size">サイズ</string>
+    <string name="bar_distance">距離</string>
+    <string name="bar_shape">形</string>
+    <string name="bar_shape_flat">平面</string>
+    <string name="bar_shape_curved">曲面</string>
+    <string name="bar_background">背景</string>
+    <string name="bar_background_room">部屋</string>
+    <string name="bar_background_dark">暗闇</string>
+    <string name="bar_leave">切断</string>
+    <string name="bar_close">閉じる</string>
+    <string name="bar_position">位置</string>
+    <string name="bar_position_fixed">固定</string>
+    <string name="bar_position_follow">ついてくる</string>
+    <string name="bar_reset_presets">初期設定に戻す</string>
+    <string name="bar_reset_confirm">よろしいですか？</string>
+    <string name="rest_button">レストモード</string>
+    <string name="bar_backspace">削除</string>
+    <string name="streaming_notice">映像はお持ちの本体から配信されます。速くて安定したWi-Fiが必要です。ルーターの近くだと快適です。</string>
+    <string name="controller_title">オプション</string>
+    <string name="controller_intro">最初の4つは、BluetoothでヘッドセットにつないだDualSense（PS5のコントローラー）用の設定です。次に本体へ接続したときから反映されます。</string>
+    <string name="controller_triggers">アダプティブトリガー</string>
+    <string name="controller_triggers_detail">L2・R2トリガーが、ゲームに合わせて固くなったり震えたりします。本体で遊ぶときと同じです。</string>
+    <string name="controller_lights">コントローラーのライト</string>
+    <string name="controller_lights_detail">本体のときと同じように、コントローラーのライトの色が変わります。</string>
+    <string name="controller_motion">モーションとタッチパッド</string>
+    <string name="controller_motion_detail">コントローラーを傾けたり、タッチパッドをなぞったりするゲーム用です。</string>
+    <string name="controller_haptics">ハプティック振動（テスト中）</string>
+    <string name="controller_haptics_detail">PS5ゲームの、より細やかな振動です。調整中のため、遅れたりざらついたりすることがあります。</string>
+    <string name="controller_done">完了</string>
+    <string name="option_smooth">フレーム生成（試験的）</string>
+    <string name="option_smooth_detail">試験的な機能です。1秒間に30フレームで動くゲームに中間フレームを作り、より滑らかに見せます。すでに60フレームのゲームはそのままです。不具合が出ることがあり、動きが速いと輪郭がゆれることがあります。</string>
+    <string name="option_ambient">アンビエントライト</string>
+    <string name="option_ambient_detail">画面のまわりに細い枠を付け、映像の色をまわりにやわらかく光らせます。</string>
+    <string-array name="pad_controls">
+        <item>×ボタン</item>
+        <item>○ボタン</item>
+        <item>□ボタン</item>
+        <item>△ボタン</item>
+        <item>方向ボタン左</item>
+        <item>方向ボタン右</item>
+        <item>方向ボタン上</item>
+        <item>方向ボタン下</item>
+        <item>L1</item>
+        <item>R1</item>
+        <item>L3（左スティックを押し込む）</item>
+        <item>R3（右スティックを押し込む）</item>
+        <item>OPTIONS</item>
+        <item>クリエイト</item>
+        <item>タッチパッドを押す</item>
+        <item>PS</item>
+        <item>L2</item>
+        <item>R2</item>
+        <item>左スティック：右に倒す</item>
+        <item>左スティック：下に倒す</item>
+        <item>右スティック：右に倒す</item>
+        <item>右スティック：下に倒す</item>
+    </string-array>
+    <string name="pad_learn_open">ほかのゲームパッドを設定</string>
+    <string name="pad_learn_title">ゲームパッドのボタン</string>
+    <string name="pad_learn_waiting">PlayStation以外のゲームパッドや、ボタンの割り当てが入れ替わってしまうゲームパッド用です。始めるには、ゲームパッドのボタンを何か押してください。</string>
+    <string name="pad_learn_prompt">ゲームパッドで、次のボタンを押してください：</string>
+    <string name="pad_learn_step">%1$d / %2$d</string>
+    <string name="pad_learn_skip">これをとばす</string>
+    <string name="pad_learn_reset">標準に戻す</string>
+    <string name="pad_learn_done">設定が終わりました。このゲームパッドはアプリが覚えておきます。</string>
+    <string name="bar_options">映像の設定</string>
+    <string name="bar_console_mark">コントローラー</string>
+    <string name="bar_options_back">戻る</string>
+    <string name="bar_options_hint">変更したい項目を選んでください。フレーム生成は別のリストが開きます。</string>
+    <string name="bar_option_triggers">アダプティブトリガー</string>
+    <string name="bar_option_lights">コントローラーのライト</string>
+    <string name="bar_option_motion">モーションとタッチパッド</string>
+    <string name="bar_option_haptics">ハプティック振動</string>
+    <string name="bar_option_smooth">フレーム生成</string>
+    <string name="bar_option_on">オン</string>
+    <string name="stream_connecting_remote">インターネット経由で接続しています…最大1分ほどかかります</string>
+    <string name="consoles_local">このネットワーク（最高画質・低遅延）</string>
+    <string name="consoles_remote">インターネット経由（遅延が大きめ）</string>
+    <string name="consoles_remote_hint">外出先で遊ぶときに使います。自宅より画質が下がり、操作の反応も少し遅れます。本体の電源が入っているか、レストモードで「常にインターネットに接続」がオンになっている必要があります。</string>
+    <string name="consoles_remote_loading">アカウントの本体を探しています…</string>
+    <string name="consoles_remote_empty">アカウントの本体に、リモートプレイがオンになっているものがありません。「本体の準備のしかた」をタップしてください。</string>
+    <string name="consoles_remote_error">いまはアカウントを確認できませんでした（%1$s）。ヘッドセットがインターネットにつながっているか確認してください。</string>
+    <string name="consoles_remote_retry">もう一度試す</string>
+    <string name="consoles_remote_off">この本体はリモートプレイがオフです</string>
+    <string name="console_play_remote">インターネット経由でプレイ</string>
+    <string name="consoles_local_empty">このネットワークでは、まだ本体が見つかっていません。</string>
+    <string name="guide_open">本体の準備のしかた</string>
+    <string name="guide_title">はじめる前に、本体で行う設定</string>
+    <string name="guide_intro">設定は1回だけで、テレビにつないだ本体で行います。そのあとはテレビがなくても遊べます。</string>
+    <string name="guide_done">わかりました</string>
+    <string-array name="guide_steps">
+        <item>ここで使ったのと同じPlayStation Networkアカウントで、本体にサインインします。</item>
+        <item>［設定］ › ［システム］ › ［リモートプレイ］を開き、「リモートプレイを有効にする」をオンにします。</item>
+        <item>レストモードから起動するには、［設定］ › ［システム］ › ［省電力］ › ［レストモード中に使う機能］を開き、「常にインターネットに接続」と「ネットワーク経由でPS5の電源を入れる」をオンにします。</item>
+        <item>同じネットワークで使う場合：ここに本体が表示されたら、「ペアリング」をタップします。本体で［設定］ › ［システム］ › ［リモートプレイ］ › ［機器をペアリング］を開き、表示される8桁の番号を入力します。</item>
+        <item>外出先では番号は必要ありません。本体は「インターネット経由」に自動で表示されます。</item>
+    </string-array>
+    <string name="consoles_local_hint">自宅で、本体と同じWi-Fiにヘッドセットをつないで使います。</string>
+    <string name="quit_restart">本体が接続を完了できませんでした。本体を再起動して（完全に電源を切ってから入れ直して）、もう一度お試しください。</string>
+    <string name="quit_in_use">本体から、リモートプレイはすでにほかの機器で使用中だと通知されました。ほかの接続を終了してから、もう一度お試しください。ほかに接続がない場合は、本体を再起動してください。</string>
+    <string name="quit_refused">本体が接続を拒否しました。本体でリモートプレイがオンになっているか、このヘッドセットとのペアリングが残っているか確認してください。</string>
+    <string name="quit_version">本体が、このアプリの新しいバージョンを求めています。Farsofaを更新してください。</string>
+    <string name="quit_disconnected">本体が接続を終了しました。同じアカウントで、ほかの人が本体を使い始めたときに起こります。</string>
+    <string name="quit_remote_link">インターネット経由でペアリングできませんでした。本体が、ここで使ったのと同じPlayStationアカウントになっているか確認してください。</string>
+    <string name="quit_other">接続が切れました。何度も起こる場合は、本体を再起動してもう一度お試しください。</string>
+    <string name="quit_remote_failed">インターネット経由で接続できませんでした（%1$s）。「本体の準備のしかた」を確認してください。すべてオンになっている場合は、本体を再起動してもう一度お試しください。</string>
+    <string name="report_open">うまく動きませんか？エラーレポートを送る</string>
+    <string name="report_title">エラーレポートを送る</string>
+    <string name="report_body">アプリは、最近遊んだときの技術的な記録をヘッドセットに残しています。うまくいったこと、接続が止まった場所、Wi-Fiの状態などです。これを送っていただくと、原因を見つけて直すのに役立ちます。</string>
+    <string name="report_privacy">アカウント、パスワード、本体の名前、ネットワーク上のアドレスは含まれません。「送信」をタップするまで、何も送られません。</string>
+    <string name="report_send">送信</string>
+    <string name="report_failed">いまは送信できませんでした。ヘッドセットがインターネットにつながっているか確認して、もう一度お試しください。</string>
+    <string name="report_sent">レポートを送信しました。コードはこちらです：</string>
+    <string name="report_sent_hint">contato@allbele.com にお問い合わせの際は、このコードをお知らせください。レポートを見つけやすくなります。</string>
+    <string name="bar_option_count">フレームカウンター</string>
+    <string name="frame_count">ゲーム%1$d＋アプリ生成%2$d（合計で毎秒%3$d）・最長待ち%4$dms</string>
+    <string name="frame_count_off">フレーム生成はオフです：ゲーム本来の映像だけを表示しています</string>
+    <string name="welcome_sample">近くに本体がありませんか？サンプル画像で画面を見てみましょう</string>
+    <string name="sample_hint">サンプル画像  ·  Menu（左コントローラー）またはPSボタン：画面の調整・戻る</string>
+    <string name="sample_caption">サンプル画像 · ここにゲームが表示されます</string>
+    <string name="quit_never_connected">今回は本体に接続できませんでした。もう一度お試しください。何度も起こる場合は、本体を再起動して（完全に電源を切ってから入れ直して）ください。たいていこれで直ります。</string>
+    <string name="quit_console_ended">本体が接続を終了しました。電源が切られたか、レストモードに入った可能性があります。</string>
+    <string name="bar_row_screen">画面</string>
+    <string name="bar_row_adjust">調整</string>
+    <string name="bar_row_console">本体</string>
+    <string name="bar_options_ps_hint">PSを長押しすると、このパネルを通らずに本体のメニューが開きます。</string>
+    <string name="hint_adjust">画面の調整</string>
+    <string name="hint_console_menu">本体のメニュー</string>
+    <string name="hint_leave">終了</string>
+    <string name="hint_held">長押し</string>
+    <string name="welcome_headline">PS5を、ソファから巨大な画面で。</string>
+    <string name="welcome_lead">PlayStationアカウントで1回サインインすれば、本体が自動で表示されます。</string>
+    <string name="welcome_sample_short">本体なしで画面を見る</string>
+    <string name="browser_login_card1_title">ページを開いてアカウントにサインイン</string>
+    <string name="browser_login_card1_body">最後に白紙のページが表示されます。それで正常です。</string>
+    <string name="browser_login_card2_title">その白紙ページのアドレスをコピー</string>
+    <string name="browser_login_card2_body">アドレスバーをタップして全体をコピーし、ここに貼り付けます。</string>
+    <string name="browser_login_paste">ここにアドレスを貼り付け</string>
+    <string name="login_notice">Sonyのページです。Farsofaがパスワードを見ることはありません。</string>
+    <string name="nav_controller">コントローラー</string>
+    <string name="nav_help">ヘルプ</string>
+    <string name="nav_account">アカウント</string>
+    <string name="help_title">ヘルプ</string>
+    <string name="help_contact">ご質問は contato@allbele.com まで</string>
+    <string name="help_connection">接続のヘルプ</string>
+    <string name="help_bt_title">アプリが付近のデバイスへのアクセスを求める理由</string>
+    <string name="help_bt_body">DualSenseとBluetoothで通信するためです。アダプティブトリガー、ライト、ハプティック振動に使います。\n許可しなくてもコントローラーは使えますが、これらの機能は使えません。次にヘッドセットが許可を求めます。</string>
+    <string name="help_bt_continue">続ける</string>
+    <string name="help_bt_later">あとで</string>
+    <string name="mic_title">マイク</string>
+    <string name="mic_detail">ゲームやパーティーのボイスチャット用です。声は自分の本体に送られます。どのゲームも「消音」の状態で始まります。話すときは、ゲーム中に操作パネルを開き、「本体」の行で「消音」から「マイク」に切り替えます。スピーカーだと相手にエコーが聞こえることがあるので、ヘッドホンをおすすめします。</string>
+    <string name="mic_rationale_title">アプリがマイクを求める理由</string>
+    <string name="mic_rationale_body">ゲームやパーティーのボイスチャットで、あなたの声を本体に届けるためです。声は自分の本体にだけ、マイクがオンのときだけ送られます。\n次にヘッドセットが許可を求めます。</string>
+    <string name="mic_rationale_continue">続ける</string>
+    <string name="mic_rationale_later">あとで</string>
+    <string name="mic_bar_muted">消音</string>
+    <string name="mic_bar_open">マイク</string>
+    <string name="help_need_title">必要なもの</string>
+    <string name="help_need_1">PS5と、最初の準備のときだけテレビ</string>
+    <string name="help_need_2">本体で使っているPlayStationアカウント</string>
+    <string name="help_need_3">ヘッドセットとペアリングしたコントローラー、またはTouchコントローラー</string>
+    <string name="help_back">戻る</string>
+    <string name="account_title">アカウント</string>
+    <string name="account_body">PlayStationアカウントでサインインしています。</string>
+    <string name="consoles_searching_title">このネットワークの本体を探しています</string>
+    <string name="consoles_searching_body">PS5の電源を入れるか、レストモードにして、ヘッドセットと同じWi-Fiにつないでください。ここに自動で表示されます。</string>
+    <string name="consoles_searching_short">検索中…</string>
+    <string name="console_status_unlinked">%1$s。まだペアリングしていません</string>
+    <string name="console_remote_status">このネットワークの外です。電源オンかレストモードが必要です</string>
+    <string name="notice_title">接続できませんでした</string>
+    <string name="notice_other">ほかの原因</string>
+    <string name="pair_intro">本体でこの順にメニューを開き、表示される8桁の番号をここに入力してください。</string>
+    <string name="path_settings">設定</string>
+    <string name="path_system">システム</string>
+    <string name="path_remote_play">リモートプレイ</string>
+    <string name="path_link_device">機器をペアリング</string>
+    <string name="path_power_saving">省電力</string>
+    <string name="path_rest_features">レストモード中に使う機能</string>
+    <string name="path_enable_remote">リモートプレイを有効にする</string>
+    <string name="controller_subtitle">ヘッドセットとペアリングしたDualSenseに、次のゲームから反映されます。</string>
+    <string name="controller_haptics_title">ハプティック振動</string>
+    <string name="chip_testing">テスト中</string>
+    <string name="controller_deadzone">スティックのデッドゾーン</string>
+    <string name="controller_deadzone_detail">キャラクターが勝手に動くときは大きくしてください。</string>
+    <string name="guide_card1_title">同じアカウント</string>
+    <string name="guide_card2_title">リモートプレイをオンにする</string>
+    <string name="guide_card3_title">レストモードから起動できるようにする</string>
+    <string name="guide_card3_body">2つの項目をオンにすると、本体が自動で起動します。</string>
+    <string name="guide_card4_title">このネットワークでペアリング</string>
+    <string name="guide_card4_body">ここに本体が表示されたら「ペアリング」を選び、8桁の番号を入力します。</string>
+    <string name="guide_note_title">外出先では番号は要りません。</string>
+    <string name="guide_note_body">本体は自動で「インターネット経由でプレイ」に表示されます。</string>
+    <string name="report_headline">問題が起きましたか？</string>
+    <string name="report_included_title">レポートに含まれるもの</string>
+    <string name="report_included">ヘッドセットの機種、アプリのバージョン、所要時間、接続エラー。</string>
+    <string name="report_excluded_title">含まれないもの</string>
+    <string name="report_excluded">アカウント、パスワード、ゲーム画面、ネットワークのアドレス。</string>
+    <string name="settings_picture">映像</string>
+    <string name="settings_controller">コントローラー</string>
+    <string name="option_bitrate">ビットレート</string>
+    <string name="option_bitrate_detail">本体が送るデータ量です。映像がカクつくときは下げ、Wi-Fiが強いときは上げてください。</string>
+    <string name="option_bitrate_auto">自動</string>
+    <string name="option_bitrate_value">%1$d Mbps</string>
+    <string name="option_sharpen">シャープネス</string>
+    <string name="option_sharpen_detail">映像の細かい部分をくっきりさせます。</string>
+    <string name="option_sharpen_off">オフ</string>
+    <string name="option_sharpen_low">弱</string>
+    <string name="option_sharpen_mid">中</string>
+    <string name="option_sharpen_high">強</string>
+    <string name="option_hdr">HDR</string>
+    <string name="option_hdr_detail">本体にHDR映像（10ビット）を要求し、ヘッドセットの画面に合わせて表示します。本体側でHDRをオンにしておく必要があります。</string>
+    <string name="nav_video">映像</string>
+    <string name="video_subtitle">次に始めるゲームから適用されます。</string>
+    <string name="stream_reconnecting">再接続しています…</string>
+    <string name="stream_hdr_on">HDRをオンにしています…</string>
+    <string name="stream_hdr_off">HDRをオフにしています…</string>
+
+    <!-- Connecting a controller to the headset -->
+    <string name="padguide_title">コントローラーをヘッドセットに接続する</string>
+    <string name="padguide_badge">コントローラー接続中：%1$s</string>
+    <string name="padguide_step1_title">コントローラーをペアリングモードにする</string>
+    <string name="padguide_step1_body">コントローラーの電源が切れた状態で、Createボタン（タッチパッドの左の小さいボタン）とPSボタンを、ライトバーが点滅するまで同時に長押しします。</string>
+    <string name="padguide_step2_title">ヘッドセットのBluetoothでペアリングする</string>
+    <string name="padguide_step2_body">下のボタンからヘッドセットのBluetooth設定を開きます。新しいデバイスのペアリングを選び、「DualSense Wireless Controller」をタップします。</string>
+    <string name="padguide_open_bluetooth">Bluetooth設定を開く</string>
+    <string name="padguide_step3_title">プレイする</string>
+    <string name="padguide_step3_body">ライトが点灯したままになります。以降は、ヘッドセットをつけた状態でPSボタンを押すと、コントローラーの電源が入ります。本体が別の部屋にあっても、外出先でも同じです。コントローラーはヘッドセットとつながっているからです。</string>
+    <string name="padguide_note_title">本体には接続されません。</string>
+    <string name="padguide_note_body">コントローラーは一度に1台の機器としかつながりません。ヘッドセットとペアリングしている間は、PSボタンを押しても本体の電源は入りません。本体で使うときは、USBケーブルで本体につなぎ、PSボタンを押してください。</string>
+    <string name="padguide_other">ほかのBluetoothコントローラーも使えます。Touchコントローラーはペアリング不要です。</string>
+    <string name="padguide_menu">コントローラーを接続する</string>
+    <string name="padguide_next">次へ：コントローラーを接続する</string>
+    <string name="padguide_warn_title">ヘッドセットにコントローラーが接続されていません</string>
+    <string name="padguide_warn_body">コントローラーは、本体ではなくヘッドセットとペアリングしてください。\nTouchコントローラーでも遊べます。</string>
+    <string name="padguide_warn_how">接続のしかた</string>
+    <string name="padguide_warn_touch">Touchコントローラーで遊ぶ</string>
+</resources>

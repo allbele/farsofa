@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cancel">Cancelar</string>
+
+    <string name="welcome_body">Jogue os jogos do seu console numa tela gigante dentro do headset, com a TV desligada. Você entra com a sua conta uma vez e o app encontra o console sozinho.</string>
+    <string name="welcome_sign_in">Entrar com a conta da PlayStation</string>
+    <string name="sign_in_failed">Não deu para entrar. Veja se o headset está com internet e tente de novo.</string>
+    <string name="sign_out">Sair da conta</string>
+    <string name="login_title">Entrar com a conta da PlayStation</string>
+
+    <string name="consoles_title">Seus consoles</string>
+    <string name="consoles_searching">Procurando o console no seu Wi-Fi…</string>
+    <string name="consoles_searching_hint">O console precisa estar ligado, ou em repouso (luz laranja), e no mesmo Wi-Fi do headset. É a primeira vez? Toque em \"Como preparar o console\".</string>
+    <string name="console_ready">Ligado</string>
+    <string name="console_standby">Em repouso (luz laranja)</string>
+    <string name="console_offline">Não encontrado neste Wi-Fi</string>
+    <string name="console_waking">Ligando…</string>
+    <string name="console_pair">Vincular</string>
+    <string name="console_play">Jogar</string>
+    <string name="console_wake_and_play">Ligar e jogar</string>
+    <string name="console_forget">Remover</string>
+    <string name="console_rename">Renomear</string>
+    <string name="rename_title">Renomear este console</string>
+    <string name="rename_hint">Nome exibido só neste app; o console mantém o dele.</string>
+    <string name="rename_save">Salvar</string>
+    <string name="wake_timeout">O console não ligou sozinho. Ligue-o pelo botão e tente de novo.</string>
+
+    <string name="pair_title">Vincular ao %1$s</string>
+    <string name="pair_steps">Isto só é pedido uma vez. Na TV, com o controle do console, abra Configurações › Sistema › Uso remoto › Vincular dispositivo. Vai aparecer um código de 8 números: digite-o aqui.</string>
+    <string name="pair_code_label">Código de 8 números</string>
+    <string name="pair_failed">Não funcionou. Confira os números e veja se o console está na mesma conta da PlayStation que você usou aqui. O código muda a cada tentativa.</string>
+
+    <string name="stream_connecting">Conectando…</string>
+    <string name="stream_exit_hint">Para sair: segure L1 + R1 + Options</string>
+    <string name="stream_failed_start">Não foi possível conectar ao console.</string>
+    <string name="stream_ended_error">A conexão caiu: %1$s</string>
+    <string name="stream_login_pin_title">Digite a senha de 4 números do seu perfil no console</string>
+    <string name="stream_login_pin_incorrect">Senha errada. Tente de novo</string>
+    <string name="immersive_failed">Não foi possível iniciar a tela imersiva.</string>
+    <string name="welcome_browser_sign_in">A página de login não carrega? Entre pelo navegador</string>
+    <string name="browser_login_title">Entrar pelo navegador</string>
+    <string name="browser_login_step_1">1. Abra a página de login no navegador e entre. Ao terminar, você cai em uma página em branco.</string>
+    <string name="browser_login_open">Abrir o navegador</string>
+    <string name="browser_login_step_2">2. Copie o endereço dessa página em branco na barra de endereços e cole aqui.</string>
+    <string name="browser_login_address_label">Endereço da página em branco</string>
+    <string name="browser_login_rejected">Esse não é o endereço da página final. Ele começa com https://remoteplay.dl.playstation.net</string>
+    <string name="browser_login_continue">Continuar</string>
+    <string name="immersive_hint">Toque no PS: ajustar a tela  ·  Segurar PS: menu do console  ·  Sair: segure L1 + R1 + Options</string>
+    <string name="bar_save_preset">+ Salvar esta tela</string>
+    <string name="bar_remove_preset">Remover %1$s</string>
+    <string name="bar_preset_base">Tela</string>
+    <string name="preset_sofa">Sofá</string>
+    <string name="preset_cinema">Cinema</string>
+    <string name="preset_desk">Mesa</string>
+    <string name="bar_size">Tamanho</string>
+    <string name="bar_distance">Distância</string>
+    <string name="bar_shape">FORMATO</string>
+    <string name="bar_shape_flat">Plana</string>
+    <string name="bar_shape_curved">Curva</string>
+    <string name="bar_background">FUNDO</string>
+    <string name="bar_background_room">Sala</string>
+    <string name="bar_background_dark">Escuro</string>
+    <string name="bar_leave">Desconectar</string>
+    <string name="bar_close">Fechar</string>
+    <string name="bar_position">POSIÇÃO</string>
+    <string name="bar_position_fixed">Fixa</string>
+    <string name="bar_position_follow">Me segue</string>
+    <string name="bar_reset_presets">Restaurar</string>
+    <string name="bar_reset_confirm">Confirmar?</string>
+    <string name="rest_button">Repouso</string>
+    <string name="bar_backspace">Apagar</string>
+    <string name="streaming_notice">A imagem é transmitida do seu próprio console. Precisa de um Wi-Fi rápido e estável; perto do roteador funciona melhor.</string>
+    <string name="controller_title">Opções</string>
+    <string name="controller_intro">As quatro primeiras são para o DualSense (o controle do PS5) ligado ao headset por Bluetooth. Valem a partir da próxima vez que você conectar ao console.</string>
+    <string name="controller_triggers">Gatilhos adaptáveis</string>
+    <string name="controller_triggers_detail">Os gatilhos L2 e R2 endurecem ou tremem conforme o jogo, como no console.</string>
+    <string name="controller_lights">Luzes do controle</string>
+    <string name="controller_lights_detail">A luz do controle muda de cor como no console.</string>
+    <string name="controller_motion">Movimento e touchpad</string>
+    <string name="controller_motion_detail">Para jogos que pedem inclinar o controle ou deslizar o dedo no touchpad.</string>
+    <string name="controller_haptics">Vibração detalhada (em teste)</string>
+    <string name="controller_haptics_detail">A vibração mais rica dos jogos de PS5. Ainda em ajuste: pode atrasar ou ficar áspera.</string>
+    <string name="controller_done">Pronto</string>
+    <string name="option_smooth">Geração de quadros (experimental)</string>
+    <string name="option_smooth_detail">Experimental. Cria quadros intermediários para os jogos que rodam a 30 quadros por segundo, deixando tudo mais fluido. Jogos que já rodam a 60 ficam como estão. Pode apresentar falhas: em movimento rápido as bordas podem tremer.</string>
+    <string name="option_ambient">Luz ambiente</string>
+    <string name="option_ambient_detail">Uma moldura fina em volta da tela e as cores da imagem brilhando suavemente ao redor.</string>
+    <string-array name="pad_controls">
+        <item>Cruz</item>
+        <item>Círculo</item>
+        <item>Quadrado</item>
+        <item>Triângulo</item>
+        <item>Direcional para a esquerda</item>
+        <item>Direcional para a direita</item>
+        <item>Direcional para cima</item>
+        <item>Direcional para baixo</item>
+        <item>L1</item>
+        <item>R1</item>
+        <item>L3 (aperte o analógico esquerdo)</item>
+        <item>R3 (aperte o analógico direito)</item>
+        <item>Options</item>
+        <item>Create</item>
+        <item>Clique do touchpad</item>
+        <item>PS</item>
+        <item>L2</item>
+        <item>R2</item>
+        <item>Analógico esquerdo: para a direita</item>
+        <item>Analógico esquerdo: para baixo</item>
+        <item>Analógico direito: para a direita</item>
+        <item>Analógico direito: para baixo</item>
+    </string-array>
+    <string name="pad_learn_open">Configurar outro controle</string>
+    <string name="pad_learn_title">Botões do controle</string>
+    <string name="pad_learn_waiting">Para um controle que não é da PlayStation ou que está com os botões trocados. Aperte qualquer botão dele para começar.</string>
+    <string name="pad_learn_prompt">No seu controle, aperte:</string>
+    <string name="pad_learn_step">%1$d de %2$d</string>
+    <string name="pad_learn_skip">Pular este</string>
+    <string name="pad_learn_reset">Voltar ao padrão</string>
+    <string name="pad_learn_done">Pronto. O app vai lembrar deste controle.</string>
+    <string name="bar_options">Ajustes de vídeo</string>
+    <string name="bar_console_mark">CONTROLE</string>
+    <string name="bar_options_back">Voltar</string>
+    <string name="bar_options_hint">Escolha o que quer mudar. A geração de quadros abre uma lista própria.</string>
+    <string name="bar_option_triggers">Gatilhos adaptáveis</string>
+    <string name="bar_option_lights">Luzes do controle</string>
+    <string name="bar_option_motion">Movimento e touchpad</string>
+    <string name="bar_option_haptics">Vibração detalhada</string>
+    <string name="bar_option_smooth">Geração de quadros</string>
+    <string name="bar_option_on">Ligado</string>
+    <string name="stream_connecting_remote">Conectando pela internet… pode levar até um minuto</string>
+    <string name="consoles_local">Nesta rede (melhor imagem, menos atraso)</string>
+    <string name="consoles_remote">Pela internet (mais atraso)</string>
+    <string name="consoles_remote_hint">Para jogar fora de casa. A imagem fica menos nítida e os comandos respondem um pouco depois do que em casa. O console precisa estar ligado, ou em repouso com \"Continuar conectado à Internet\" ativado.</string>
+    <string name="consoles_remote_loading">Procurando os consoles da sua conta…</string>
+    <string name="consoles_remote_empty">Nenhum console da sua conta está com o Uso remoto ligado. Toque em \"Como preparar o console\".</string>
+    <string name="consoles_remote_error">Não foi possível consultar a sua conta agora (%1$s). Veja se o headset está com internet.</string>
+    <string name="consoles_remote_retry">Tentar de novo</string>
+    <string name="consoles_remote_off">Uso remoto desligado neste console</string>
+    <string name="console_play_remote">Jogar pela internet</string>
+    <string name="consoles_local_empty">Nenhum console encontrado nesta rede ainda.</string>
+    <string name="guide_open">Como preparar o console</string>
+    <string name="guide_title">Antes de começar, no console</string>
+    <string name="guide_intro">Isto se faz uma vez, com o console ligado a uma TV. Depois a TV não é mais necessária.</string>
+    <string name="guide_done">Entendi</string>
+    <string-array name="guide_steps">
+        <item>Entre no console com a mesma conta da PlayStation Network que você usou aqui.</item>
+        <item>Abra Configurações › Sistema › Uso remoto e ligue \"Ativar o Uso remoto\".</item>
+        <item>Para ligar a partir do repouso: Configurações › Sistema › Economia de energia › Recursos disponíveis no modo de repouso, e ligue \"Continuar conectado à Internet\" e \"Habilitar opção de ligar o PS5 a partir da rede\".</item>
+        <item>Nesta rede: quando o console aparecer aqui, toque em Vincular. No console, abra Configurações › Sistema › Uso remoto › Vincular dispositivo e digite o código de 8 números exibido.</item>
+        <item>Fora de casa não há código: o console aparece sozinho em \"Pela internet\".</item>
+    </string-array>
+    <string name="consoles_local_hint">Use esta em casa, com o headset no mesmo Wi-Fi do console.</string>
+    <string name="quit_restart">O console não completou a conexão. Reinicie o console (desligue por completo e ligue de novo) e tente outra vez.</string>
+    <string name="quit_in_use">O console diz que o Uso remoto já está em uso por outro aparelho. Feche a outra conexão e tente de novo. Se não houver outra, reinicie o console.</string>
+    <string name="quit_refused">O console recusou a conexão. Veja se o Uso remoto está ligado no console e se ele ainda está vinculado a este headset.</string>
+    <string name="quit_version">O console pede uma versão mais nova deste app. Atualize o Farsofa.</string>
+    <string name="quit_disconnected">O console encerrou a conexão. Isso acontece quando alguém começa a usar o console com a mesma conta.</string>
+    <string name="quit_remote_link">Não foi possível vincular pela internet. Veja se o console está na mesma conta da PlayStation que você usou aqui.</string>
+    <string name="quit_other">A conexão caiu. Se isso se repetir, reinicie o console e tente outra vez.</string>
+    <string name="quit_remote_failed">Não foi possível conectar pela internet (%1$s). Veja o guia \"Como preparar o console\"; se já estiver tudo ligado, reinicie o console e tente outra vez.</string>
+    <string name="report_open">Algo deu errado? Enviar relatório de erro</string>
+    <string name="report_title">Enviar relatório de erro</string>
+    <string name="report_body">O app guarda no headset um diário técnico das últimas vezes que você jogou: o que funcionou, onde a conexão parou, a qualidade do Wi-Fi. Enviar esse diário ajuda a descobrir e corrigir o problema.</string>
+    <string name="report_privacy">Não vai junto: sua conta, sua senha, o nome do console, endereços da sua rede. Nada é enviado sem você tocar em Enviar.</string>
+    <string name="report_send">Enviar</string>
+    <string name="report_failed">Não foi possível enviar agora. Veja se o headset está com internet e tente de novo.</string>
+    <string name="report_sent">Relatório enviado. Este é o código dele:</string>
+    <string name="report_sent_hint">Se for pedir ajuda em contato@allbele.com, informe este código para acharmos o seu relatório.</string>
+    <string name="bar_option_count">Contador de quadros</string>
+    <string name="frame_count">%1$d do jogo + %2$d criados pelo app (%3$d por segundo no total) · maior espera %4$d ms</string>
+    <string name="frame_count_off">Geração de quadros desligada: só as imagens do próprio jogo</string>
+    <string name="welcome_sample">Sem console por perto? Veja a tela com uma imagem de exemplo</string>
+    <string name="sample_hint">Imagem de exemplo  ·  Menu (controle esquerdo) ou botão PS: ajustar a tela ou voltar</string>
+    <string name="sample_caption">Imagem de exemplo · seu jogo aparece aqui</string>
+    <string name="quit_never_connected">Não foi possível entrar no console desta vez. Tente de novo. Se continuar, reinicie o console (desligue por completo e ligue de novo): isso costuma resolver.</string>
+    <string name="quit_console_ended">O console encerrou a conexão. Ele pode ter sido desligado ou colocado em modo de repouso.</string>
+    <string name="bar_row_screen">Tela</string>
+    <string name="bar_row_adjust">Ajuste</string>
+    <string name="bar_row_console">Console</string>
+    <string name="bar_options_ps_hint">Segurar o PS abre direto o menu do console, sem passar por este painel.</string>
+    <string name="hint_adjust">Ajustar a tela</string>
+    <string name="hint_console_menu">Menu do console</string>
+    <string name="hint_leave">Sair</string>
+    <string name="hint_held">segurando</string>
+    <string name="welcome_headline">Seu PS5 numa tela gigante, do sofá.</string>
+    <string name="welcome_lead">Entre uma vez com a sua conta da PlayStation e o console aparece sozinho.</string>
+    <string name="welcome_sample_short">Ver a tela sem console</string>
+    <string name="browser_login_card1_title">Abra a página e entre na sua conta</string>
+    <string name="browser_login_card1_body">No fim você cai numa página em branco. É isso mesmo.</string>
+    <string name="browser_login_card2_title">Copie o endereço dessa página em branco</string>
+    <string name="browser_login_card2_body">Toque na barra de endereço, copie tudo e cole aqui.</string>
+    <string name="browser_login_paste">Cole o endereço aqui</string>
+    <string name="login_notice">Você está na página da Sony. O Farsofa não vê a sua senha.</string>
+    <string name="nav_controller">Controle</string>
+    <string name="nav_help">Ajuda</string>
+    <string name="nav_account">Conta</string>
+    <string name="help_title">Ajuda</string>
+    <string name="help_contact">Dúvidas? Escreva para contato@allbele.com</string>
+    <string name="help_connection">Ajuda com a conexão</string>
+    <string name="help_bt_title">Por que o app pede acesso a dispositivos próximos</string>
+    <string name="help_bt_body">Isso deixa o app falar com o seu DualSense por Bluetooth: gatilhos adaptáveis, luzes e vibração detalhada.\nSem isso o controle funciona, só que sem esses extras. Em seguida, o headset vai pedir a sua permissão.</string>
+    <string name="help_bt_continue">Continuar</string>
+    <string name="help_bt_later">Agora não</string>
+    <string name="mic_title">Microfone</string>
+    <string name="mic_detail">Para a conversa por voz em jogos e grupos: sua voz vai para o seu console. Todo jogo começa no mudo. Para falar, abra a barra durante o jogo e, na linha Console, passe de Mudo para Falar. Com alto-falantes, quem conversa com você pode ouvir eco: use fone de ouvido.</string>
+    <string name="mic_rationale_title">Por que o app pede o microfone</string>
+    <string name="mic_rationale_body">Isso leva a sua voz ao console, para a conversa por voz em jogos e grupos. Ela vai só para o seu console, e só enquanto o microfone estiver ligado.\nEm seguida, o headset vai pedir a sua permissão.</string>
+    <string name="mic_rationale_continue">Continuar</string>
+    <string name="mic_rationale_later">Agora não</string>
+    <string name="mic_bar_muted">Mudo</string>
+    <string name="mic_bar_open">Falar</string>
+    <string name="help_need_title">O que você precisa</string>
+    <string name="help_need_1">Um PS5, e uma TV só para o primeiro preparo</string>
+    <string name="help_need_2">A conta da PlayStation que você usa no console</string>
+    <string name="help_need_3">Um controle pareado com o headset, ou os controles Touch</string>
+    <string name="help_back">Voltar</string>
+    <string name="account_title">Conta</string>
+    <string name="account_body">Você entrou com a sua conta da PlayStation.</string>
+    <string name="consoles_searching_title">Procurando consoles nesta rede</string>
+    <string name="consoles_searching_body">Ligue o PS5 ou deixe-o em repouso, no mesmo Wi-Fi do headset. Ele aparece aqui sozinho.</string>
+    <string name="consoles_searching_short">Procurando…</string>
+    <string name="console_status_unlinked">%1$s. Ainda não vinculado</string>
+    <string name="console_remote_status">Fora desta rede. Precisa estar ligado ou em repouso</string>
+    <string name="notice_title">A conexão não funcionou</string>
+    <string name="notice_other">Outras causas</string>
+    <string name="pair_intro">No console, abra este caminho e digite aqui o código de 8 números que aparecer.</string>
+    <string name="path_settings">Configurações</string>
+    <string name="path_system">Sistema</string>
+    <string name="path_remote_play">Uso remoto</string>
+    <string name="path_link_device">Vincular dispositivo</string>
+    <string name="path_power_saving">Economia de energia</string>
+    <string name="path_rest_features">Recursos disponíveis no modo de repouso</string>
+    <string name="path_enable_remote">Ativar o Uso remoto</string>
+    <string name="controller_subtitle">Valem para o DualSense pareado com o headset, a partir do próximo jogo.</string>
+    <string name="controller_haptics_title">Vibração detalhada</string>
+    <string name="chip_testing">em teste</string>
+    <string name="controller_deadzone">Zona morta dos analógicos</string>
+    <string name="controller_deadzone_detail">Aumente se o personagem anda sozinho.</string>
+    <string name="guide_card1_title">Mesma conta</string>
+    <string name="guide_card2_title">Ligue o Uso remoto</string>
+    <string name="guide_card3_title">Deixe o repouso acordar o console</string>
+    <string name="guide_card3_body">Ligue as duas opções para o console acordar sozinho.</string>
+    <string name="guide_card4_title">Vincule nesta rede</string>
+    <string name="guide_card4_body">Quando o console aparecer aqui, escolha Vincular e digite o código de 8 números.</string>
+    <string name="guide_note_title">Fora de casa não há código.</string>
+    <string name="guide_note_body">O console aparece sozinho como \"Jogar pela internet\".</string>
+    <string name="report_headline">Algo deu errado?</string>
+    <string name="report_included_title">Vai no relatório</string>
+    <string name="report_included">Modelo do headset, versão do app, tempos e erros de conexão.</string>
+    <string name="report_excluded_title">Não vai</string>
+    <string name="report_excluded">Sua conta, senha, imagens do jogo ou endereço de rede.</string>
+    <string name="settings_picture">Imagem</string>
+    <string name="settings_controller">Controle</string>
+    <string name="option_bitrate">Taxa de bits</string>
+    <string name="option_bitrate_detail">Quanto o console envia. Diminua se a imagem travar; aumente com Wi-Fi forte.</string>
+    <string name="option_bitrate_auto">Automática</string>
+    <string name="option_bitrate_value">%1$d Mbps</string>
+    <string name="option_sharpen">Nitidez</string>
+    <string name="option_sharpen_detail">Realça os detalhes finos da imagem.</string>
+    <string name="option_sharpen_off">Desligada</string>
+    <string name="option_sharpen_low">Leve</string>
+    <string name="option_sharpen_mid">Média</string>
+    <string name="option_sharpen_high">Forte</string>
+    <string name="option_hdr">HDR</string>
+    <string name="option_hdr_detail">Pede ao console a imagem em HDR (10 bits) e a ajusta à tela do headset. O HDR precisa estar ligado no console.</string>
+    <string name="nav_video">Vídeo</string>
+    <string name="video_subtitle">Valem a partir do próximo jogo que você iniciar.</string>
+    <string name="stream_reconnecting">Reconectando…</string>
+    <string name="stream_hdr_on">Ligando o HDR…</string>
+    <string name="stream_hdr_off">Desligando o HDR…</string>
+
+    <!-- Connecting a controller to the headset -->
+    <string name="padguide_title">Conecte o controle ao headset</string>
+    <string name="padguide_badge">Controle conectado: %1$s</string>
+    <string name="padguide_step1_title">Coloque o controle em modo de pareamento</string>
+    <string name="padguide_step1_body">Com o controle desligado, segure juntos o botão Create (o pequeno, à esquerda do touchpad) e o botão PS até a barra de luz começar a piscar.</string>
+    <string name="padguide_step2_title">Pareie no Bluetooth do headset</string>
+    <string name="padguide_step2_body">Abra os ajustes de Bluetooth do headset pelo botão abaixo. Escolha parear um novo dispositivo e toque em \"DualSense Wireless Controller\".</string>
+    <string name="padguide_open_bluetooth">Abrir ajustes de Bluetooth</string>
+    <string name="padguide_step3_title">Jogue</string>
+    <string name="padguide_step3_body">A luz fica acesa. A partir daí, para ligar o controle, aperte o botão PS com o headset ligado. Com o console em outro cômodo, ou fora de casa, funciona igual: o controle fala com o headset.</string>
+    <string name="padguide_note_title">Não fica conectado ao console.</string>
+    <string name="padguide_note_body">O controle fala com um aparelho de cada vez. Enquanto estiver pareado com o headset, ele não liga o console. Para voltar a usá-lo no console, conecte-o ao console com o cabo USB e aperte o botão PS.</string>
+    <string name="padguide_other">Outros gamepads Bluetooth também servem. Os controles Touch funcionam sem parear nada.</string>
+    <string name="padguide_menu">Conectar o controle</string>
+    <string name="padguide_next">Próximo: conectar o controle</string>
+    <string name="padguide_warn_title">Nenhum controle conectado ao headset</string>
+    <string name="padguide_warn_body">Pareie o controle com o headset, não com o console.\nOu jogue com os controles Touch.</string>
+    <string name="padguide_warn_how">Como conectar</string>
+    <string name="padguide_warn_touch">Jogar com os controles Touch</string>
+</resources>

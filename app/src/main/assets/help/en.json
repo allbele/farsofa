@@ -1,0 +1,176 @@
+{
+  "version": 2,
+  "min_app": 0,
+  "notice": null,
+  "topics": [
+    {
+      "id": "before",
+      "title": "Before you start",
+      "summary": "What to have at hand the first time.",
+      "body": [
+        "You need four things. Most of them you set up once.",
+        "A PS5 turned on and connected to a TV. You need the TV only once, for the setup.",
+        "The PlayStation account you use on the console, to sign in to this app.",
+        "A controller. A DualSense paired with the headset works best. The Touch controllers work too.",
+        "Good Wi-Fi. Close to the router is best."
+      ],
+      "open": "console_guide"
+    },
+    {
+      "id": "controller",
+      "title": "Connect the controller to the headset",
+      "summary": "Pair it with the headset, not with the console. A controller talks to one device at a time.",
+      "body": [
+        "Pair the controller with the headset, not with the console. A controller talks to one device at a time.",
+        "While it is paired with the headset, it will not turn the console on. To use it on the console again, connect it to the console with the USB cable and press the PS button.",
+        "The Touch controllers work without pairing anything. Other Bluetooth gamepads work too."
+      ],
+      "steps": [
+        "With the controller off, hold the Create button (the small one left of the touchpad) and the PS button together until the light bar starts flashing.",
+        "On the Quest, open the Bluetooth settings. Choose to pair a new device and tap \"DualSense Wireless Controller\".",
+        "The light stays on. From now on, press the PS button with the headset on to turn the controller on."
+      ],
+      "open": "controller_guide"
+    },
+    {
+      "id": "touch",
+      "title": "Play with the Touch controllers",
+      "summary": "Which Touch button is which PS5 button.",
+      "body": [
+        "Each Touch button sends one PS5 button:",
+        "Right controller: A is Cross. B is Circle. Pressing the stick is R3. The grip button is R1. The trigger is R2.",
+        "Left controller: X is Square. Y is Triangle. Pressing the stick is L3. The grip button is L1. The trigger is L2. The two sticks work as the left and right sticks.",
+        "The Touch controllers have no D-pad (arrows), Create, Touchpad, PS or Options button. These are on the app's bar, in the Console row: point at one and pull the trigger.",
+        "To open the bar, tap the menu button on the left controller. Tap it again to close it.",
+        "To leave, hold the menu button on the left controller for about 2 seconds. You can also choose Disconnect on the bar."
+      ],
+      "open": "controller_settings"
+    },
+    {
+      "id": "connection",
+      "title": "The connection does not work",
+      "summary": "Go through these in order.",
+      "body": [
+        "Try these in order. After each one, try to connect again."
+      ],
+      "steps": [
+        "Check that the console and this app use the same PlayStation account.",
+        "On the console, turn on Remote Play: Settings › System › Remote Play › Enable Remote Play.",
+        "The console must be on, or in rest mode. For rest mode, turn on both options in Settings › System › Power Saving › Features Available in Rest Mode: \"Stay Connected to the Internet\" and \"Enable Turning On PS5 from Network\".",
+        "Link the console again. In the app, choose Remove on the console, then Link. On the console, open Settings › System › Remote Play › Link Device and enter the 8-digit code.",
+        "Restart the console fully: turn it off completely, not into rest mode, and turn it on again. This often helps.",
+        "If the console says Remote Play is already in use, close the other connection and try again. If there is no other, restart the console."
+      ],
+      "open": "console_guide"
+    },
+    {
+      "id": "picture",
+      "title": "The picture freezes or looks blurry",
+      "summary": "Mostly a Wi-Fi matter.",
+      "body": [
+        "The picture depends on the network between the console and the headset. These help, most helpful first."
+      ],
+      "steps": [
+        "Connect the PS5 to the router with a network cable. This helps the most.",
+        "Put the headset on the 5 GHz Wi-Fi (or 6 GHz), close to the router.",
+        "Pause downloads on the console and on other devices.",
+        "In Video, lower the Bitrate.",
+        "In Video, turn off Frame generation if flaws show up in the picture.",
+        "Over the internet the picture is less sharp than at home. That is normal."
+      ],
+      "open": "video_settings"
+    },
+    {
+      "id": "sound",
+      "title": "Sound and voice chat",
+      "summary": "What works and what does not.",
+      "body": [
+        "The game's sound plays through the headset.",
+        "For headphones, plug them into the headset or pair Bluetooth headphones with it. Bluetooth headphones may lag a little.",
+        "The controller's speaker and headphone jack do not work over Bluetooth.",
+        "Voice chat is an option still in testing, off at first. Turn it on in Controller › Microphone; the app asks for permission first.",
+        "Every game starts with the microphone muted. To talk, open the bar and, in the Console row, switch from Muted to Mic on. Press it again to go back to Muted.",
+        "With speakers, the people you talk to may hear an echo: headphones help. The microphone goes back to muted when you leave the game or take the headset off."
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "When you finish",
+      "summary": "How to close, and how to put the console in rest mode.",
+      "body": [
+        "Rest mode, in the Console row of the bar, puts the console in rest mode and closes the game. It asks for a second press to confirm.",
+        "Disconnect only closes the game and leaves the console as it is.",
+        "The console also goes into rest mode by itself after the time set in its power saving settings.",
+        "Or, from the console's own menu: hold the PS button (with the Touch controllers, choose PS on the bar), then Power › Enter Rest Mode.",
+        "To turn the controller off, hold the PS button until the light goes out. It takes about 10 seconds, sometimes a little more."
+      ]
+    },
+    {
+      "id": "blocked",
+      "title": "What Remote Play does not show",
+      "summary": "These limits come from the console, not from the app.",
+      "body": [
+        "Video and music apps (Netflix, YouTube, Disney+ and others) and Blu-ray or DVD discs do not show.",
+        "PS VR2 games do not work.",
+        "In some games, some images are not shown."
+      ]
+    },
+    {
+      "id": "tv",
+      "title": "The TV turns on by itself",
+      "summary": "The console turns on the TV when it wakes up.",
+      "body": [
+        "To stop this, change one option on the console.",
+        "Open Settings › System › HDMI and turn off the option that turns the TV on together with the console."
+      ]
+    },
+    {
+      "id": "away",
+      "title": "Play away from home",
+      "summary": "No code needed.",
+      "body": [
+        "The console shows up by itself under \"Over the internet\". There is no code.",
+        "The console must be on, or in rest mode with \"Stay Connected to the Internet\" turned on.",
+        "The picture is less sharp, and the controls answer a little later than at home.",
+        "Some networks block this kind of connection: hotels, workplaces and mobile data. When that happens, there is nothing the app can do."
+      ]
+    },
+    {
+      "id": "account",
+      "title": "My account and my password",
+      "summary": "Who sees what.",
+      "body": [
+        "You sign in on Sony's own page. The app does not see your password.",
+        "The app uses the console's own Remote Play feature.",
+        "Farsofa is independent. It is not affiliated with Sony or endorsed by Sony."
+      ]
+    },
+    {
+      "id": "permission",
+      "title": "Why the app asks for access to nearby devices",
+      "summary": "It is for talking to the controller over Bluetooth.",
+      "body": [
+        "The app uses it to talk to a DualSense over Bluetooth: adaptive triggers, lights and detailed vibration.",
+        "Without it, the controller still works: buttons, sticks, motion and touchpad. Only those extras are missing.",
+        "You can allow it later in the Quest settings, in this app's permissions (in the privacy section)."
+      ]
+    },
+    {
+      "id": "report",
+      "title": "Something went wrong",
+      "summary": "Send an error report.",
+      "body": [
+        "The app keeps a technical diary on the headset of the last times you played. Sending it helps find the problem.",
+        "It includes: headset model, app version, timings and connection errors.",
+        "It does not include: your account, your password, game pictures or network addresses.",
+        "Nothing is sent unless you tap Send."
+      ],
+      "steps": [
+        "Tap \"Send an error report\" below.",
+        "Tap Send.",
+        "The app shows a code. If you write to contato@allbele.com, quote this code so we can find your report."
+      ],
+      "open": "report"
+    }
+  ]
+}

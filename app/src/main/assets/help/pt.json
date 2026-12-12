@@ -1,0 +1,176 @@
+{
+  "version": 2,
+  "min_app": 0,
+  "notice": null,
+  "topics": [
+    {
+      "id": "before",
+      "title": "Antes de começar",
+      "summary": "O que ter em mãos na primeira vez.",
+      "body": [
+        "Você precisa de quatro coisas. A maioria você prepara uma vez só.",
+        "Um PS5 ligado e conectado a uma TV. A TV só é necessária uma vez, para o preparo.",
+        "A conta da PlayStation que você usa no console, para entrar neste app.",
+        "Um controle. O DualSense pareado com o headset é o melhor. Os controles Touch também funcionam.",
+        "Um bom Wi-Fi. Perto do roteador é o ideal."
+      ],
+      "open": "console_guide"
+    },
+    {
+      "id": "controller",
+      "title": "Conectar o controle ao headset",
+      "summary": "Pareie com o headset, não com o console. O controle fala com um aparelho de cada vez.",
+      "body": [
+        "Pareie o controle com o headset, não com o console. O controle fala com um aparelho de cada vez.",
+        "Enquanto estiver pareado com o headset, ele não liga o console. Para voltar a usá-lo no console, conecte-o ao console com o cabo USB e aperte o botão PS.",
+        "Os controles Touch funcionam sem parear nada. Outros gamepads Bluetooth também servem."
+      ],
+      "steps": [
+        "Com o controle desligado, segure juntos o botão Create (o pequeno, à esquerda do touchpad) e o botão PS até a barra de luz começar a piscar.",
+        "No Quest, abra os ajustes de Bluetooth. Escolha parear um novo dispositivo e toque em \"DualSense Wireless Controller\".",
+        "A luz fica acesa. A partir daí, para ligar o controle, aperte o botão PS com o headset ligado."
+      ],
+      "open": "controller_guide"
+    },
+    {
+      "id": "touch",
+      "title": "Jogar com os controles Touch",
+      "summary": "Qual botão do Touch é qual botão do PS5.",
+      "body": [
+        "Cada botão do Touch envia um botão do PS5:",
+        "Controle direito: A é Cruz. B é Círculo. Apertar o analógico é R3. O botão lateral (grip) é R1. O gatilho é R2.",
+        "Controle esquerdo: X é Quadrado. Y é Triângulo. Apertar o analógico é L3. O botão lateral (grip) é L1. O gatilho é L2. Os dois analógicos funcionam como o analógico esquerdo e o direito.",
+        "Os controles Touch não têm direcional (setas), Create, Touchpad, PS nem Options. Esses botões ficam na barra do app, na linha Console: aponte para um e puxe o gatilho.",
+        "Para abrir a barra, toque no botão de menu do controle esquerdo. Toque de novo para fechar.",
+        "Para sair, segure o botão de menu do controle esquerdo por cerca de 2 segundos. Também dá para escolher Desconectar na barra."
+      ],
+      "open": "controller_settings"
+    },
+    {
+      "id": "connection",
+      "title": "A conexão não funciona",
+      "summary": "Siga esta ordem.",
+      "body": [
+        "Tente nesta ordem. Depois de cada passo, tente conectar de novo."
+      ],
+      "steps": [
+        "Veja se o console e este app usam a mesma conta da PlayStation.",
+        "No console, ligue o Uso remoto: Configurações › Sistema › Uso remoto › Ativar o Uso remoto.",
+        "O console precisa estar ligado, ou em repouso. Para o repouso, ligue as duas opções em Configurações › Sistema › Economia de energia › Recursos disponíveis no modo de repouso: \"Continuar conectado à Internet\" e \"Habilitar opção de ligar o PS5 a partir da rede\".",
+        "Vincule o console de novo. No app, escolha Remover no console e depois Vincular. No console, abra Configurações › Sistema › Uso remoto › Vincular dispositivo e digite o código de 8 números.",
+        "Reinicie o console por completo: desligue de verdade, não só em repouso, e ligue de novo. Isso costuma resolver.",
+        "Se o console disser que o Uso remoto já está em uso, feche a outra conexão e tente de novo. Se não houver outra, reinicie o console."
+      ],
+      "open": "console_guide"
+    },
+    {
+      "id": "picture",
+      "title": "A imagem trava ou fica borrada",
+      "summary": "Quase sempre é questão de Wi-Fi.",
+      "body": [
+        "A imagem depende da rede entre o console e o headset. Estas dicas ajudam, da que mais ajuda para a que menos ajuda."
+      ],
+      "steps": [
+        "Ligue o PS5 ao roteador por cabo de rede. É o que mais ajuda.",
+        "Coloque o headset no Wi-Fi de 5 GHz (ou 6 GHz), perto do roteador.",
+        "Pause downloads no console e em outros aparelhos.",
+        "Em Vídeo, diminua a Taxa de bits.",
+        "Em Vídeo, desligue a Geração de quadros se aparecerem falhas na imagem.",
+        "Pela internet a imagem fica menos nítida do que em casa. Isso é normal."
+      ],
+      "open": "video_settings"
+    },
+    {
+      "id": "sound",
+      "title": "Som e conversa por voz",
+      "summary": "O que funciona e o que não funciona.",
+      "body": [
+        "O som do jogo sai pelo headset.",
+        "Para usar fone de ouvido, conecte-o ao headset ou pareie um fone Bluetooth com ele. O fone Bluetooth pode ter um pequeno atraso.",
+        "O alto-falante e a entrada de fone do controle não funcionam por Bluetooth.",
+        "A conversa por voz é uma opção ainda em teste, desligada de início. Ligue em Controle › Microfone; o app pede a permissão antes.",
+        "Todo jogo começa com o microfone no mudo. Para falar, abra a barra e, na linha Console, passe de Mudo para Falar. Toque de novo para voltar ao Mudo.",
+        "Com alto-falantes, quem conversa com você pode ouvir eco: fone de ouvido ajuda. O microfone volta ao mudo quando você sai do jogo ou tira o headset."
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "Ao terminar",
+      "summary": "Como encerrar e como pôr o console em repouso.",
+      "body": [
+        "Repouso, na linha Console da barra, põe o console em repouso e fecha o jogo. Ele pede um segundo toque para confirmar.",
+        "Desconectar só fecha o jogo e deixa o console como está.",
+        "O console também entra em repouso sozinho depois do tempo definido nos ajustes de economia de energia dele.",
+        "Ou, pelo menu do próprio console: segure o botão PS (com os controles Touch, escolha PS na barra), escolha a opção de energia e depois Entrar no modo de repouso.",
+        "Para desligar o controle, segure o botão PS até a luz apagar. Leva cerca de 10 segundos, às vezes um pouco mais."
+      ]
+    },
+    {
+      "id": "blocked",
+      "title": "O que o Uso remoto não mostra",
+      "summary": "Esses limites vêm do console, não do app.",
+      "body": [
+        "Apps de vídeo e música (Netflix, YouTube, Disney+ e outros) e discos Blu-ray ou DVD não aparecem.",
+        "Jogos de PS VR2 não funcionam.",
+        "Em alguns jogos, algumas imagens não aparecem."
+      ]
+    },
+    {
+      "id": "tv",
+      "title": "A TV liga sozinha",
+      "summary": "O console liga a TV quando acorda.",
+      "body": [
+        "Para evitar isso, mude uma opção no console.",
+        "Abra Configurações › Sistema › HDMI e desligue a opção que liga a TV junto com o console."
+      ]
+    },
+    {
+      "id": "away",
+      "title": "Jogar fora de casa",
+      "summary": "Sem código.",
+      "body": [
+        "O console aparece sozinho em \"Pela internet\". Não há código.",
+        "O console precisa estar ligado, ou em repouso com \"Continuar conectado à Internet\" ligado.",
+        "A imagem fica menos nítida e os comandos respondem com um pouco mais de atraso do que em casa.",
+        "Algumas redes bloqueiam esse tipo de conexão: hotel, trabalho e dados móveis. Quando isso acontece, o app não pode fazer nada."
+      ]
+    },
+    {
+      "id": "account",
+      "title": "Minha conta e minha senha",
+      "summary": "Quem vê o quê.",
+      "body": [
+        "O login é feito na página da Sony. O app não vê a sua senha.",
+        "O app usa o Uso remoto do próprio console.",
+        "O Farsofa é independente. Não é afiliado à Sony nem endossado por ela."
+      ]
+    },
+    {
+      "id": "permission",
+      "title": "Por que o app pede acesso a dispositivos próximos",
+      "summary": "É para falar com o controle por Bluetooth.",
+      "body": [
+        "O app usa esse acesso para falar com um DualSense por Bluetooth: gatilhos adaptáveis, luzes e vibração detalhada.",
+        "Sem ele, o controle funciona do mesmo jeito: botões, analógicos, movimento e touchpad. Só ficam de fora esses extras.",
+        "Dá para permitir depois, nos ajustes do Quest, nas permissões deste app (na parte de privacidade)."
+      ]
+    },
+    {
+      "id": "report",
+      "title": "Algo deu errado",
+      "summary": "Envie um relatório de erro.",
+      "body": [
+        "O app guarda no headset um diário técnico das últimas vezes que você jogou. Enviar esse diário ajuda a achar o problema.",
+        "Vai no relatório: modelo do headset, versão do app, tempos e erros de conexão.",
+        "Não vai: sua conta, sua senha, imagens do jogo ou endereço de rede.",
+        "Nada é enviado sem você tocar em Enviar."
+      ],
+      "steps": [
+        "Toque em \"Enviar relatório de erro\", aqui embaixo.",
+        "Toque em Enviar.",
+        "O app mostra um código. Se você escrever para contato@allbele.com, informe esse código para acharmos o seu relatório."
+      ],
+      "open": "report"
+    }
+  ]
+}

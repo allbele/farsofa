@@ -1,0 +1,176 @@
+{
+  "version": 2,
+  "min_app": 0,
+  "notice": null,
+  "topics": [
+    {
+      "id": "before",
+      "title": "Antes de empezar",
+      "summary": "Qué tener a mano la primera vez.",
+      "body": [
+        "Necesitas cuatro cosas. La mayoría se preparan una sola vez.",
+        "Una PS5 encendida y conectada a una tele. La tele solo hace falta una vez, para la preparación.",
+        "La cuenta de PlayStation que usas en la consola, para iniciar sesión en esta app.",
+        "Un mando. Lo mejor es un DualSense emparejado con el visor. Los mandos Touch también funcionan.",
+        "Un buen Wi-Fi. Lo ideal es estar cerca del router."
+      ],
+      "open": "console_guide"
+    },
+    {
+      "id": "controller",
+      "title": "Conectar el mando al visor",
+      "summary": "Empárejalo con el visor, no con la consola. Un mando habla con un solo aparato a la vez.",
+      "body": [
+        "Empareja el mando con el visor, no con la consola. Un mando habla con un solo aparato a la vez.",
+        "Mientras esté emparejado con el visor, no enciende la consola. Para volver a usarlo en la consola, conéctalo a ella con el cable USB y pulsa el botón PS.",
+        "Los mandos Touch funcionan sin emparejar nada. Otros mandos Bluetooth también sirven."
+      ],
+      "steps": [
+        "Con el mando apagado, mantén pulsados a la vez el botón Create (el pequeño, a la izquierda del panel táctil) y el botón PS hasta que la barra de luz empiece a parpadear.",
+        "En el Quest, abre los ajustes de Bluetooth. Elige emparejar un dispositivo nuevo y toca \"DualSense Wireless Controller\".",
+        "La luz se queda encendida. A partir de ahora, para encender el mando, pulsa el botón PS con el visor puesto."
+      ],
+      "open": "controller_guide"
+    },
+    {
+      "id": "touch",
+      "title": "Jugar con los mandos Touch",
+      "summary": "Qué botón del Touch es cada botón de la PS5.",
+      "body": [
+        "Cada botón del Touch envía un botón de la PS5:",
+        "Mando derecho: A es Cruz. B es Círculo. Pulsar el stick es R3. El botón lateral (grip) es R1. El gatillo es R2.",
+        "Mando izquierdo: X es Cuadrado. Y es Triángulo. Pulsar el stick es L3. El botón lateral (grip) es L1. El gatillo es L2. Los dos sticks funcionan como el stick izquierdo y el derecho.",
+        "Los mandos Touch no tienen cruceta (flechas), Create, Touchpad, PS ni Options. Esos botones están en la barra de la app, en la fila Consola: apunta a uno y aprieta el gatillo.",
+        "Para abrir la barra, toca el botón de menú del mando izquierdo. Tócalo de nuevo para cerrarla.",
+        "Para salir, mantén pulsado el botón de menú del mando izquierdo unos 2 segundos. También puedes elegir Desconectar en la barra."
+      ],
+      "open": "controller_settings"
+    },
+    {
+      "id": "connection",
+      "title": "La conexión no funciona",
+      "summary": "Sigue este orden.",
+      "body": [
+        "Prueba en este orden. Después de cada paso, intenta conectar de nuevo."
+      ],
+      "steps": [
+        "Comprueba que la consola y esta app usen la misma cuenta de PlayStation.",
+        "En la consola, activa el Uso a distancia: Ajustes › Sistema › Uso a distancia › Activar el Uso a distancia.",
+        "La consola debe estar encendida o en modo de reposo. Para el reposo, activa las dos opciones en Ajustes › Sistema › Ahorro de energía › Funciones disponibles en modo de reposo: \"Mantenerse conectado a Internet\" y \"Activar el encendido de tu PS5 desde la red\".",
+        "Vuelve a emparejar la consola. En la app, elige Quitar en la consola y luego Emparejar. En la consola, abre Ajustes › Sistema › Uso a distancia › Emparejar dispositivo y escribe el código de 8 dígitos.",
+        "Reinicia la consola por completo: apágala del todo, no solo en reposo, y vuelve a encenderla. Suele ayudar.",
+        "Si la consola dice que el Uso a distancia ya está en uso, cierra la otra conexión e inténtalo de nuevo. Si no hay otra, reinicia la consola."
+      ],
+      "open": "console_guide"
+    },
+    {
+      "id": "picture",
+      "title": "La imagen se congela o se ve borrosa",
+      "summary": "Casi siempre es cosa del Wi-Fi.",
+      "body": [
+        "La imagen depende de la red entre la consola y el visor. Esto ayuda, de lo que más ayuda a lo que menos."
+      ],
+      "steps": [
+        "Conecta la PS5 al router con un cable de red. Es lo que más ayuda.",
+        "Pon el visor en el Wi-Fi de 5 GHz (o de 6 GHz), cerca del router.",
+        "Pausa las descargas en la consola y en otros aparatos.",
+        "En Vídeo, baja la Tasa de bits.",
+        "En Vídeo, desactiva la Generación de fotogramas si aparecen fallos en la imagen.",
+        "Por internet la imagen es menos nítida que en casa. Es normal."
+      ],
+      "open": "video_settings"
+    },
+    {
+      "id": "sound",
+      "title": "Sonido y chat de voz",
+      "summary": "Qué funciona y qué no.",
+      "body": [
+        "El sonido del juego sale por el visor.",
+        "Para usar auriculares, conéctalos al visor o empareja unos auriculares Bluetooth con él. Los Bluetooth pueden tener un poco de retraso.",
+        "El altavoz y la entrada de auriculares del mando no funcionan por Bluetooth.",
+        "El chat de voz es una opción todavía en pruebas, desactivada al principio. Actívalo en Mando › Micrófono; la app te pide permiso antes.",
+        "Cada partida empieza con el micrófono en silencio. Para hablar, abre la barra y, en la fila Consola, pasa de Mudo a Hablar. Púlsalo otra vez para volver a Mudo.",
+        "Con altavoces, quienes hablan contigo pueden oír eco: los auriculares ayudan. El micrófono vuelve a silencio cuando sales del juego o te quitas el visor."
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "Al terminar",
+      "summary": "Cómo cerrar y cómo poner la consola en reposo.",
+      "body": [
+        "Reposo, en la fila Consola de la barra, pone la consola en reposo y cierra el juego. Pide una segunda pulsación para confirmar.",
+        "Desconectar solo cierra el juego y deja la consola como está.",
+        "La consola también pasa sola al modo de reposo cuando pasa el tiempo fijado en sus ajustes de ahorro de energía.",
+        "O desde el menú de la propia consola: mantén pulsado el botón PS (con los mandos Touch, elige PS en la barra), abre la opción de energía y elige entrar en modo de reposo.",
+        "Para apagar el mando, mantén pulsado el botón PS hasta que se apague la luz. Tarda unos 10 segundos, a veces un poco más."
+      ]
+    },
+    {
+      "id": "blocked",
+      "title": "Lo que el Uso a distancia no muestra",
+      "summary": "Estos límites son de la consola, no de la app.",
+      "body": [
+        "Las apps de vídeo y música (Netflix, YouTube, Disney+ y otras) y los discos Blu-ray o DVD no se ven.",
+        "Los juegos de PS VR2 no funcionan.",
+        "En algunos juegos, algunas imágenes no se muestran."
+      ]
+    },
+    {
+      "id": "tv",
+      "title": "La tele se enciende sola",
+      "summary": "La consola enciende la tele cuando se despierta.",
+      "body": [
+        "Para evitarlo, cambia una opción en la consola.",
+        "Abre Ajustes › Sistema › HDMI y desactiva la opción que enciende la tele junto con la consola."
+      ]
+    },
+    {
+      "id": "away",
+      "title": "Jugar fuera de casa",
+      "summary": "Sin código.",
+      "body": [
+        "La consola aparece sola en \"Por internet\". No hay código.",
+        "La consola debe estar encendida, o en modo de reposo con \"Mantenerse conectado a Internet\" activado.",
+        "La imagen es menos nítida y los controles responden un poco más tarde que en casa.",
+        "Algunas redes bloquean este tipo de conexión: hoteles, lugares de trabajo y datos móviles. Cuando pasa eso, la app no puede hacer nada."
+      ]
+    },
+    {
+      "id": "account",
+      "title": "Mi cuenta y mi contraseña",
+      "summary": "Quién ve qué.",
+      "body": [
+        "Inicias sesión en la página de Sony. La app no ve tu contraseña.",
+        "La app usa el Uso a distancia de la propia consola.",
+        "Farsofa es independiente. No está afiliada a Sony ni cuenta con su respaldo."
+      ]
+    },
+    {
+      "id": "permission",
+      "title": "Por qué la app pide acceso a dispositivos cercanos",
+      "summary": "Es para hablar con el mando por Bluetooth.",
+      "body": [
+        "La app lo usa para hablar con un DualSense por Bluetooth: gatillos adaptativos, luces y vibración detallada.",
+        "Sin él, el mando funciona igual: botones, sticks, movimiento y panel táctil. Solo te quedas sin esos extras.",
+        "Puedes permitirlo más tarde en los ajustes del Quest, en los permisos de esta app (en la parte de privacidad)."
+      ]
+    },
+    {
+      "id": "report",
+      "title": "Algo salió mal",
+      "summary": "Envía un informe de error.",
+      "body": [
+        "La app guarda en el visor un registro técnico de las últimas veces que jugaste. Enviarlo ayuda a encontrar el problema.",
+        "Va en el informe: modelo del visor, versión de la app, tiempos y errores de conexión.",
+        "No va: tu cuenta, tu contraseña, imágenes del juego ni direcciones de red.",
+        "No se envía nada hasta que toques Enviar."
+      ],
+      "steps": [
+        "Toca \"Envía un informe de error\", aquí abajo.",
+        "Toca Enviar.",
+        "La app muestra un código. Si escribes a contato@allbele.com, indica este código para que podamos encontrar tu informe."
+      ],
+      "open": "report"
+    }
+  ]
+}
